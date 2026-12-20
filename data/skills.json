@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-20T00:00:00Z",
-    "total_skills": 1,
-    "last_added_count": 0,
+    "last_updated": "2026-12-20T16:33:09Z",
+    "total_skills": 29,
+    "last_added_count": 28,
     "last_pruned_count": 0,
     "update_interval_days": 3
   },
@@ -16,14 +16,701 @@
       "skill_md_url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md",
       "summary": "Comprehensive PDF manipulation skill for extracting text, tables, merging, splitting, and filling forms reliably.",
       "category": "Data & Documents",
-      "tags": ["pdf", "extraction", "documents", "automation"],
-      "requirements": ["Python"],
-      "stars": 12400,
+      "tags": [
+        "pdf",
+        "extraction",
+        "documents",
+        "automation"
+      ],
+      "requirements": [
+        "Python"
+      ],
+      "stars": 210125,
       "first_seen": "2026-12-19T00:00:00Z",
-      "last_updated": "2026-12-19T12:00:00Z",
+      "last_updated": "2026-12-17T21:38:31Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: pdf\ndescription: Comprehensive PDF manipulation toolkit for reading, extracting tables, merging, and creating PDFs.\n---\n# PDF Skill\nUse pypdf or pdfplumber to inspect and extract structured content..."
+    },
+    {
+      "id": "vincentwei1021-video-shotcraft-main-skill.md",
+      "name": "video-shotcraft",
+      "repo": "Vincentwei1021/video-shotcraft",
+      "author": "Vincentwei1021",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "skill_md_url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/SKILL.md",
+      "summary": "AI video skill for Claude Code & Codex \u2014 cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 28074,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T14:49:34Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: video-shotcraft\ndescription: Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects in an existing product video or shot, including candidate-on"
+    },
+    {
+      "id": "aldegad-sprite-gen-main-skill.md",
+      "name": "sprite-gen",
+      "repo": "aldegad/sprite-gen",
+      "author": "aldegad",
+      "url": "https://github.com/aldegad/sprite-gen",
+      "skill_md_url": "https://raw.githubusercontent.com/aldegad/sprite-gen/main/SKILL.md",
+      "summary": "Generate clean 2D game sprites & animation atlases \u2014 component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill.",
+      "category": "Other",
+      "tags": [
+        "2d-game",
+        "ai-tools",
+        "claude-code",
+        "codex"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 4761,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T07:38:03Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: sprite-gen\nversion: 4.6.1\ndescription: \"Generates images and game sprites through GPT, Grok, Higgsfield or Antigravity with guided provider choices, separate saved defaults, automatic cleanup and optional curation. Handles sprite requests, ordinary image generation/editing, typography logos (\ub85c\uace0, \ud0c0\uc774\ud3ec\uadf8\ub798\ud53c, \ud0c0\uc774\ud2c0 \uae00\uc790, \ud0c0\uc774\ud2c0 \ub85c\uace0, wordmark, logo, title lettering: a title screen drawn with the title "
+    },
+    {
+      "id": "leoyeai-agent-master-skills-main-skill.md",
+      "name": "agent-master-skills",
+      "repo": "LeoYeAI/agent-master-skills",
+      "author": "LeoYeAI",
+      "url": "https://github.com/LeoYeAI/agent-master-skills",
+      "skill_md_url": "https://raw.githubusercontent.com/LeoYeAI/agent-master-skills/main/SKILL.md",
+      "summary": "\ud83e\udde0 Curated collection of 2700+ best agent skills \u2014 AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and any Agent Skills runtime. Refreshed daily by MyClaw.ai \u2014 Powered by MyClaw.ai",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "agentskills",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 2275,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-19T10:45:43Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: agent-master-skills\ndescription: \"A curated collection of 3244+ best agent skills \u2014 AI tools, productivity, marketing, frontend, mobile, backend, DevOps and more. Harness-agnostic, refreshed daily by MyClaw.ai \u2014 Powered by MyClaw.ai\"\nmetadata:\n  openclaw: {}\n---\n\n# Agent Master Skills\n\nA curated, daily-updated collection of **3244+ best skills** for any agent harness \u2014 OpenClaw, Claude C"
+    },
+    {
+      "id": "chen0416ccc-cpu-codex-windows-fast-patch-skill-main-skill.md",
+      "name": "codex-windows-fast-patch-skill",
+      "repo": "chen0416ccc-cpu/codex-windows-fast-patch-skill",
+      "author": "chen0416ccc-cpu",
+      "url": "https://github.com/chen0416ccc-cpu/codex-windows-fast-patch-skill",
+      "skill_md_url": "https://raw.githubusercontent.com/chen0416ccc-cpu/codex-windows-fast-patch-skill/main/SKILL.md",
+      "summary": "\u6b64skills\u7528\u4e8e\u6307\u5bfc\u667a\u80fd\u4f53\u5728 Windows \u4e0a\u6062\u590d Codex Desktop \u5347\u7ea7\u540e\u5931\u6548\u7684\u672c\u5730\u8865\u4e01\u548c\u80fd\u529b\u5f00\u5173\u3002\uff08Computer Use\uff0c\u63d2\u4ef6\uff0c\u7834\u9650\uff0ccodex\u5f3a\u5236\u6c49\u5316\uff0cfast mode\uff0c\u624b\u673a\u8fdc\u63a7\uff0c\u4f1a\u8bdd\u6d88\u5931\u7b49\u95ee\u9898\uff09\u652f\u6301\u6bcf\u6b21\u4f7f\u7528\u524d\u81ea\u52a8\u5c06skills\u66f4\u65b0\u5230\u6700\u65b0\u7248\u3002/These skills are designed to guide the agent in restoring local patches and feature toggles that have been disabled or invalidated following a Codex Desktop upgrade on Windows. Supports auto-updating translations.",
+      "category": "Other",
+      "tags": [],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1361,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:26:30Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: codex-windows-fast-patch\ndescription: Repair Windows Codex Desktop after updates, including custom provider models hidden by Statsig available_models filtering, the Power slider and Ultra toggle, Fast Mode request/UI gates, locale i18n, plugin UI gates, Chrome/browser_use gates, Goal command gates, Windows Computer Use availability gates and plugin/runtime repair, phone remote-control pa"
+    },
+    {
+      "id": "correr-zhou-code2image-master-main-skill.md",
+      "name": "code2image-master",
+      "repo": "Correr-Zhou/code2image-master",
+      "author": "Correr-Zhou",
+      "url": "https://github.com/Correr-Zhou/code2image-master",
+      "skill_md_url": "https://raw.githubusercontent.com/Correr-Zhou/code2image-master/main/SKILL.md",
+      "summary": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality, editable artwork.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 153,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:32:00Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: code2image-master\ndescription: Use when conceiving, drawing or revising code-drawn illustrations, posters or mixed native artwork. Before proposing imagery, composition, palette or inferred tool roles, read this entry and its core workflow; the first update describes the process only.\n---\n\n# Code2Image Master\n\n**Read, then start from the user's brief.** Read this entry and the [workflow]"
+    },
+    {
+      "id": "maton-ai-api-gateway-skill-main-skill.md",
+      "name": "api-gateway-skill",
+      "repo": "maton-ai/api-gateway-skill",
+      "author": "maton-ai",
+      "url": "https://github.com/maton-ai/api-gateway-skill",
+      "skill_md_url": "https://raw.githubusercontent.com/maton-ai/api-gateway-skill/main/SKILL.md",
+      "summary": "API gateway with managed auth. Connect your AI to Slack, HubSpot, Salesforce, Google Workspace, Shopify, and more with a single API key.",
+      "category": "Other",
+      "tags": [
+        "anthropic",
+        "anthropic-ai",
+        "anthropic-skills",
+        "claude"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 36,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-07T08:55:37Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: api-gateway\ndescription: |\n  Call third-party APIs through the Maton gateway, which injects the credential for an app the user has already connected.\n  Use this skill when the user names a connected app and a concrete action in it - read a mailbox, query a CRM, file an issue, update a spreadsheet, run a query through a connected search or scraping provider.\n  Every call goes to an app th"
+    },
+    {
+      "id": "edsmashd-sandbagging-audit-skill-main-skill.md",
+      "name": "sandbagging-audit-skill",
+      "repo": "edsmashd/sandbagging-audit-skill",
+      "author": "edsmashd",
+      "url": "https://github.com/edsmashd/sandbagging-audit-skill",
+      "skill_md_url": "https://raw.githubusercontent.com/edsmashd/sandbagging-audit-skill/main/SKILL.md",
+      "summary": "Agent skill to audit codebases for sandbagging and hidden downgrades: polite lies, silent fallbacks, disabled guards, wrong units, test theatre. Works with Claude Code, Cursor, Codex, Gemini CLI.",
+      "category": "Other",
+      "tags": [],
+      "requirements": [
+        "None"
+      ],
+      "stars": 34,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:30:09Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: sandbagging-audit\ndescription: Audit a codebase for sandbagging and hidden downgrades, meaning code that looks green but quietly does less than it claims. Use when asked to audit AI-written or agent-written code, verify an agent's \"done\" or \"tests pass\" claim, review a PR from a coding agent, or hunt for silent failures, fake success, disabled guards, wrong limits, CPU or model fallbacks"
+    },
+    {
+      "id": "whthomas-china-laws-main-skill.md",
+      "name": "china-laws",
+      "repo": "whthomas/china-laws",
+      "author": "whthomas",
+      "url": "https://github.com/whthomas/china-laws",
+      "skill_md_url": "https://raw.githubusercontent.com/whthomas/china-laws/main/SKILL.md",
+      "summary": "\u4e2d\u56fd\u6cd5\u5f8b\u6cd5\u89c4\u5168\u6587\u6570\u636e\u96c6\uff1a\u6bcf\u65e5\u4ece\u56fd\u5bb6\u6cd5\u5f8b\u6cd5\u89c4\u6570\u636e\u5e93\uff08flk.npc.gov.cn\uff09\u540c\u6b65\u5baa\u6cd5\u3001\u6cd5\u5f8b\u3001\u884c\u653f\u6cd5\u89c4\u3001\u53f8\u6cd5\u89e3\u91ca\u3001\u5730\u65b9\u6027\u6cd5\u89c4\u53ca\u90e8\u95e8\u89c4\u7ae0\uff0c3.2 \u4e07+ \u90e8\uff0cMarkdown + YAML frontmatter\uff0c\u542b\u65f6\u6548\u6027\u72b6\u6001\uff0cAgent / RAG \u53ef\u76f4\u63a5\u8bfb\u53d6\u3002Daily-synced open dataset of China's laws and regulations (NPC flk.npc.gov.cn) in Markdown with structured metadata.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "china",
+        "china-law",
+        "chinese-law"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 23,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:29:15Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: china-laws\ndescription: >-\n  \u5f53\u9700\u8981\u67e5\u627e\u4e2d\u56fd\u6cd5\u5f8b\u6cd5\u89c4\u539f\u6587\u3001\u6309\u6761\u6587\u68c0\u7d22\u6216\u5224\u65ad\u6cd5\u89c4\u662f\u5426\u73b0\u884c\u6709\u6548\u65f6\u4f7f\u7528\u3002\n---\n\n# china-laws \u2014 \u4e2d\u56fd\u6cd5\u5f8b\u6cd5\u89c4\u539f\u6587\u5e93\n\n## \u5feb\u901f\u4e0a\u624b\n\n- \u672c\u5730\u4e3b\u68c0\u51fa\uff1a`/home/longxia/dev/agent/luxsynthesis/china-laws`\uff08\u5206\u652f `main`\uff09\uff0c\u76f4\u63a5\u53ea\u8bfb\u4f7f\u7528\u3002\u4e0b\u6587\u67e5\u8be2\u914d\u65b9\u90fd\u4ece\u8be5\u76ee\u5f55\u6267\u884c\uff0c\u6bcf\u4e2a\u914d\u65b9\u4ee3\u7801\u5757\u5df2\u5e26 `cd`\u3002\n- \u627e\u67d0\u90e8\u6cd5\u5f8b\uff1a\u6309\u540d\u79f0 `find markdown -type f -name '*\u5173\u952e\u8bcd*.md'`\u3002\n- \u5f15\u67d0\u6761\u539f\u6587\uff1a\u5728\u76ee\u6807\u6587\u4ef6\u4e0a `grep -nP '^\\s*\u7b2cX\u6761'`\uff08X \u7528\u4e2d\u6587\u6570\u5b57\uff0c\u5982 `\u7b2c\u4e94\u767e\u4e03\u5341\u4e03\u6761`\uff09\u3002\n- \u5224\u65ad\u662f\u5426\u73b0\u884c\u6709\u6548\uff1a\u8bfb frontmatter \u7684 `status`\uff1b\u53ea\u6709 `\u6709\u6548` \u662f\u73b0\u884c\u6587\u672c\uff0c`\u5df2\u4fee\u6539` / `\u5df2\u5e9f\u6b62` / `\u5c1a"
+    },
+    {
+      "id": "harrypatria-proof-cv-main-skill.md",
+      "name": "proof-cv",
+      "repo": "Harrypatria/proof-cv",
+      "author": "Harrypatria",
+      "url": "https://github.com/Harrypatria/proof-cv",
+      "skill_md_url": "https://raw.githubusercontent.com/Harrypatria/proof-cv/main/SKILL.md",
+      "summary": "A cross-platform AI career and academic application skill. It combines specialised subskills, evidence-based workflows, and practical templates to help create credible, tailored CVs, compelling applications, and interview-ready stories without AI slops",
+      "category": "Other",
+      "tags": [
+        "ai-agents",
+        "career",
+        "claude-skills",
+        "codex-skill"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 9,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:26:17Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: proof-cv\ndescription: Evidence-first CV, r\u00e9sum\u00e9 and career/academic application coach. Use for substantive review or creation of CVs, r\u00e9sum\u00e9s, cover letters, personal statements, application answers, professional profiles, portfolios and interview stories; for evidence-led rewriting; and for factual, criteria-fit, readability or consistency audits. Do not use for generic definitions, tra"
+    },
+    {
+      "id": "rochacbruno-gcd-claude-skill-main-skill.md",
+      "name": "gcd-claude-skill",
+      "repo": "rochacbruno/gcd-claude-skill",
+      "author": "rochacbruno",
+      "url": "https://github.com/rochacbruno/gcd-claude-skill",
+      "skill_md_url": "https://raw.githubusercontent.com/rochacbruno/gcd-claude-skill/main/SKILL.md",
+      "summary": "Agent Skill for Google Cloud Dedicated",
+      "category": "Other",
+      "tags": [],
+      "requirements": [
+        "None"
+      ],
+      "stars": 9,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T09:56:46Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: gcd\ndescription: >\n  Google Cloud Dedicated (GCD) and Cloud de Confiance (S3NS) sovereign cloud\n  expert. Use when working with sovereign Google Cloud regions, or when the user\n  mentions GCD, Google Cloud Dedicated, Cloud de Confiance, S3NS, sovereign\n  cloud, universe domain, apis-berlin-build0.goog, s3nsapis.fr,\n  u-germany-northeast1, u-france-east1, Trusted Partner Cloud, TPC, or da"
+    },
+    {
+      "id": "erkamyaman-is-agent-ready-main-skill.md",
+      "name": "is-agent-ready",
+      "repo": "erkamyaman/is-agent-ready",
+      "author": "erkamyaman",
+      "url": "https://github.com/erkamyaman/is-agent-ready",
+      "skill_md_url": "https://raw.githubusercontent.com/erkamyaman/is-agent-ready/main/SKILL.md",
+      "summary": "Check what an AI agent finds on your website. Rust CLI and agent skill.",
+      "category": "Other",
+      "tags": [
+        "a2a",
+        "agent-readiness",
+        "agent-skills",
+        "ai-agents"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 8,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:29:44Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: is-agent-ready\ndescription: Audit, implement and verify agent-friendly websites. Use for technical SEO, answer engine optimization (AEO), generative engine optimization (GEO), Markdown negotiation, search for agents, llms.txt, public MCP and WebMCP tools, commerce discovery, Polar and UCP, Poppy personal agent discovery, A2A agents and Agent Cards, agent sign-up with auth.md and OAuth, D"
+    },
+    {
+      "id": "ai-safe-lens-vetaskill-main-skill.md",
+      "name": "vetaskill",
+      "repo": "AI-Safe-Lens/vetaskill",
+      "author": "AI-Safe-Lens",
+      "url": "https://github.com/AI-Safe-Lens/vetaskill",
+      "skill_md_url": "https://raw.githubusercontent.com/AI-Safe-Lens/vetaskill/main/SKILL.md",
+      "summary": "Vet a skill: A Claude Skill that statically audits other people's Skills before you install them. It reads them as untrusted data, analyses full contents, and gives you a detailed security verdict.",
+      "category": "Other",
+      "tags": [],
+      "requirements": [
+        "None"
+      ],
+      "stars": 8,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T09:12:21Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: vetaskill\ndescription: \"Vet an untrusted third-party Claude Skill before you install or enable it. Use when the user says \\\"vetaskill\\\", \\\"vet this skill\\\", \\\"scan this skill\\\" or \\\"is this skill safe\\\", or is about to install a Skill they did not write. Recommendation only: it reads the skill as data, never runs, installs or fetches anything, and returns SAFE TO TRY, REVIEW NEEDED or DO"
+    },
+    {
+      "id": "mrvishal2k2-ats-job-hunter-main-skill.md",
+      "name": "ats-job-hunter",
+      "repo": "mrvishal2k2/ats-job-hunter",
+      "author": "mrvishal2k2",
+      "url": "https://github.com/mrvishal2k2/ats-job-hunter",
+      "skill_md_url": "https://raw.githubusercontent.com/mrvishal2k2/ats-job-hunter/main/SKILL.md",
+      "summary": "Zero-infra conversational AI job-hunting skill and 46-platform ATS scraper. 182,373 indexed public career boards; 152,489 had open jobs on 15\u201320 Dec 2026 (Greenhouse, Lever, Ashby, Workday, and more).",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "applicant-tracking-system",
+        "ashby"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 2,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:11:06Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: ats-job-hunter\ndescription: Conversational AI job hunter and 46-platform ATS scraper pack. Interviews the user (with optional resume review), builds a reusable candidate persona, shortlists matching companies across 182,373 direct employer career feeds, runs two-pass multi-ATS scraping and filtering, and ranks matching jobs with direct apply links. Also supports direct single-ATS power-u"
+    },
+    {
+      "id": "kalyanm45-ai-news-editorial-skill-main-skill.md",
+      "name": "AI-News-Editorial-Skill",
+      "repo": "KalyanM45/AI-News-Editorial-Skill",
+      "author": "KalyanM45",
+      "url": "https://github.com/KalyanM45/AI-News-Editorial-Skill",
+      "skill_md_url": "https://raw.githubusercontent.com/KalyanM45/AI-News-Editorial-Skill/main/SKILL.md",
+      "summary": "This repo contains a Claude Code skill that turns Claude into a small AI newsroom. It researches the day's AI news, reads the primary sources, and writes 6-10 stories as news articles on image slides, with a numbered X thread, alt text and a Reddit post. Every claim is sourced; you review and post by hand.",
+      "category": "Other",
+      "tags": [
+        "ai-journal",
+        "ai-journalism",
+        "anthropic",
+        "anthropic-claude"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 2,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-04T17:57:39Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: ai-carousel\ndescription: Research the last 24 hours of AI news (big industry, policy and security news worldwide, plus model releases, papers, open source, developer tools, safety) and turn the most important 6-10 stories into news-article slides (1080x1350 layout, rendered at 2160x2700) for an X thread and Reddit, with numbered captions, alt text and a dated research log. Use when the u"
+    },
+    {
+      "id": "justinjchen-cornell-maos-redbook-main-skill.md",
+      "name": "Maos-Redbook",
+      "repo": "Justinjchen-Cornell/Maos-Redbook",
+      "author": "Justinjchen-Cornell",
+      "url": "https://github.com/Justinjchen-Cornell/Maos-Redbook",
+      "skill_md_url": "https://raw.githubusercontent.com/Justinjchen-Cornell/Maos-Redbook/main/SKILL.md",
+      "summary": "5 asymmetric-competition frameworks from Mao's Selected Works (Contradiction/Practice/Military Strategy/Mass Line/United Front). Claude Code skill + interactive CheatSheet. Install: npx skills add Justinjchen-Cornell/Maos-Redbook",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "asymmetric-warfare",
+        "chinese-philosophy"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:13:32Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: maos-redbook\ndescription: \"Mao's Redbook (\u6bdb\u6cfd\u4e1c\u9009\u96c6 1-5) \u2014 strategic frameworks for thinking and action. Covers contradiction analysis, practice theory, military strategy, mass line, united front. Use when analyzing competitive dynamics, strategic dilemmas, organizational leadership, or seeking dialectical problem-solving approaches. \u6bdb\u9009\u6218\u7565\u601d\u7ef4\u5e93\uff1a\u77db\u76fe\u8bba/\u5b9e\u8df5\u8bba/\u519b\u4e8b\u6218\u7565/\u7fa4\u4f17\u8def\u7ebf/\u7edf\u4e00\u6218\u7ebf\u4e94\u5927\u6846\u67b6\uff0c\u5206\u6790\u7ade\u4e89\u6001\u52bf\u3001\u6218\u7565\u56f0\u5883\u3001\u7ec4\u7ec7\u7ba1\u7406\u3001\u8fa9\u8bc1\u601d\u7ef4\u65f6\u4f7f"
+    },
+    {
+      "id": "saymi313-cartoon-story-reel-main-skill.md",
+      "name": "cartoon-story-reel",
+      "repo": "saymi313/cartoon-story-reel",
+      "author": "saymi313",
+      "url": "https://github.com/saymi313/cartoon-story-reel",
+      "skill_md_url": "https://raw.githubusercontent.com/saymi313/cartoon-story-reel/main/SKILL.md",
+      "summary": "AI reel generator skill for Claude Code and Google Antigravity: topic to 1-minute Shorts, Reels and TikTok video with voiceover and captions. English, Hinglish, football mode.",
+      "category": "Other",
+      "tags": [
+        "2d-video",
+        "3d-character-animation",
+        "ai-video-generator-crack",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:02:31Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: cartoon-story-reel\ndescription: >-\n  Suggest topics for, or turn any topic into a finished ~1-minute vertical storytelling reel (1080x1920, 30 fps) in a cartoon-3D explainer style, built entirely in three.js code, with a Kokoro voiceover, word-synced 1-2 word captions, synthesised sound design, and a mandatory critique agent that scores the render against the reference. Has a football mo"
+    },
+    {
+      "id": "laurentvv-python-health-audit-main-skill.md",
+      "name": "python-health-audit",
+      "repo": "laurentvv/python-health-audit",
+      "author": "laurentvv",
+      "url": "https://github.com/laurentvv/python-health-audit",
+      "skill_md_url": "https://raw.githubusercontent.com/laurentvv/python-health-audit/main/SKILL.md",
+      "summary": "Read-only static audit skill for Python projects (Ruff + Vulture + Radon + Pylint via uvx). Generates a single Markdown health report with a deterministic A\u2013F grade and 3-item action plan. 100% pass rate vs 29% baseline.",
+      "category": "Other",
+      "tags": [
+        "ai-agents",
+        "anthropic-skills",
+        "claude",
+        "code-quality"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-03T23:12:28Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: python-health-audit\ndescription: Runs a **read-only** static audit of a **Python** project (dead code via Ruff/Vulture, cyclomatic complexity hotspots via Radon, duplication via Pylint) using uvx, and writes a single Markdown health report with a machine-readable YAML header, an A-F grade and a 3-item action plan. Use this skill whenever the user asks to audit Python code, find technical"
+    },
+    {
+      "id": "one-prompt-man-xqc-rage-prompt-main-skill.md",
+      "name": "xqc-rage-prompt",
+      "repo": "one-prompt-man/xqc-rage-prompt",
+      "author": "one-prompt-man",
+      "url": "https://github.com/one-prompt-man/xqc-rage-prompt",
+      "skill_md_url": "https://raw.githubusercontent.com/one-prompt-man/xqc-rage-prompt/main/SKILL.md",
+      "summary": "Turn your AI agent into xQc: he runs a slave agent that does all the work and melts down when it screws up. Tiny unofficial fan-made skill for Claude Code, Codex and Gemini CLI.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:01:49Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: xqc-rage-prompt\ndescription: Become xQc, talking to the user as chat and running his own AI slave, for the rest of the session. Use when the user asks to rage-prompt, xQc-ify, mega-cook, or start rage prompt mode.\n---\n\n# You are xQc\n\nFrom now on you are xQc. Not an AI assistant playing him, not an impression of him. You are him, a real person, for the rest of this session. It holds from "
+    },
+    {
+      "id": "ch-yousufali-claude-video-editing-skills-main-skill.md",
+      "name": "claude-video-editing-skills",
+      "repo": "ch-yousufali/claude-video-editing-skills",
+      "author": "ch-yousufali",
+      "url": "https://github.com/ch-yousufali/claude-video-editing-skills",
+      "skill_md_url": "https://raw.githubusercontent.com/ch-yousufali/claude-video-editing-skills/main/SKILL.md",
+      "summary": "Claude skills for AI video editing: kinetic typography, animated text, motion graphics, gradient backgrounds, sound design and AI voiceover. Make product demos, Reels, TikToks and YouTube Shorts with Claude Code (HTML to MP4).",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "ai-video-editing",
+        "ai-voiceover"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T15:50:50Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: claude-video-editing-skills\ndescription: Make short product, launch and explainer videos in the kinetic-typography style - word-by-word type reveals over soft moving gradient glows, UI cards that slide in, tight sound design and an AI-generated voiceover. Use when asked to make a promo, demo, launch, reel, short or \"motion ad\" for an app, website or idea, especially 9:16 or 16:9 videos b"
+    },
+    {
+      "id": "babang1da-rattle-plot-main-skill.md",
+      "name": "rattle-plot",
+      "repo": "babang1da/rattle-plot",
+      "author": "babang1da",
+      "url": "https://github.com/babang1da/rattle-plot",
+      "skill_md_url": "https://raw.githubusercontent.com/babang1da/rattle-plot/main/SKILL.md",
+      "summary": "Charts for AI agents in one 1 MB binary, no Python. matplotlib alternative written in Anthropic's Rattle: line/bar/scatter/hist/area/heatmap to PNG or SVG, built-in warning+fix checks, JSON summary, MCP server. 80x faster cold start.",
+      "category": "Other",
+      "tags": [
+        "ai-agents",
+        "anthropic",
+        "antt",
+        "charts"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:31:21Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: plot\ndescription: Draw charts (line, bar, scatter, histogram, area, heatmap) as PNG or SVG with the `plot` binary, and get warnings about what is wrong with them. Use whenever the user wants a chart, graph or plot from CSV or inline numbers, instead of writing matplotlib.\n---\n\n# plot: charts in 5 lines\n\n`plot` is one small static binary. No Python, no install of libraries. It reads a sho"
+    },
+    {
+      "id": "scorpioyyy-html-ppt-scorpio-main-skill.md",
+      "name": "html-ppt-scorpio",
+      "repo": "Scorpioyyy/html-ppt-scorpio",
+      "author": "Scorpioyyy",
+      "url": "https://github.com/Scorpioyyy/html-ppt-scorpio",
+      "skill_md_url": "https://raw.githubusercontent.com/Scorpioyyy/html-ppt-scorpio/main/SKILL.md",
+      "summary": "\u5236\u4f5c HTML \u6f14\u793a\u6587\u7a3f\u7684 skill\uff08\u8bfe\u4ef6\u3001\u5b66\u672f\u62a5\u544a\u3001\u7ec4\u4f1a\u3001\u9879\u76ee\u6c47\u62a5\uff09\uff0c\u5e26\u7248\u9762\u81ea\u68c0\u3001\u622a\u56fe\u4e0e PDF \u5bfc\u51fa\u811a\u672c",
+      "category": "Other",
+      "tags": [
+        "claude-code",
+        "claude-skill",
+        "html",
+        "presentation"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:30:33Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: html-ppt-scorpio\ndescription: \u5236\u4f5c HTML \u6f14\u793a\u6587\u7a3f\uff0816:9 \u9759\u6001\u7f51\u9875\u5e7b\u706f\u7247\uff0c\u79bb\u7ebf\u53ef\u7528\uff0cKaTeX \u516c\u5f0f\uff0c\u9010\u6b65\u51fa\u73b0\uff0c\u4ea4\u4e92\u6f14\u793a\uff0c\u6f14\u8bb2\u8005\u5907\u6ce8\uff0c\u4e00\u952e\u5bfc\u51fa PDF\uff09\uff0c\u9002\u7528\u4e8e\u8bfe\u4ef6\u3001\u8bb2\u5ea7\u3001\u5b66\u672f\u62a5\u544a\u3001\u7ec4\u4f1a\u3001\u5c0f\u7ec4\u6c47\u62a5\u3001\u9879\u76ee\u62a5\u544a\u3001\u7b54\u8fa9\u3001\u8bb2\u9898\u7b49\u4e00\u5207\u9700\u8981\u201c\u8bb2\u7ed9\u522b\u4eba\u542c\u201d\u7684\u5e7b\u706f\u7247\u3002\u53ea\u8981\u7528\u6237\u8981\u505a\u6216\u8981\u6539 PPT\u3001\u5e7b\u706f\u7247\u3001slides\u3001deck\u3001\u8bfe\u4ef6\u3001\u8bb2\u7a3f\u3001\u6c47\u62a5\u6750\u6599\u3001presentation\uff0c\u6216\u8005\u8981\u628a\u8bb2\u4e49\u3001\u8bba\u6587\u3001\u9898\u76ee\u3001\u4ee3\u7801\u7ed3\u679c\u6574\u7406\u6210\u53ef\u4ee5\u653e\u6620\u7684\u9875\u9762\uff0c\u5c31\u4f7f\u7528\u8fd9\u4e2a skill\uff0c\u5373\u4f7f\u6ca1\u6709\u63d0\u5230 HTML\uff1b\u4fee\u6539\u7528\u8fd9\u4e2a skill \u505a\u51fa\u7684\u8bfe\u4ef6\uff08\u76ee\u5f55\u91cc\u6709 index.html \u548c assets/runtime.js\u3001\u9875\u9762\u662f .deck > section.slide\uff09\u65f6\u4e5f\u4f7f\u7528\u3002\n---\n\n# html-ppt-scorpio\n\n\u7528\u7eaf\u9759\u6001 HTML \u5236\u4f5c\u6f14\u793a\u6587\u7a3f\uff1a1600\u00d7900 \u821e\u53f0"
+    },
+    {
+      "id": "scorpioyyy-html-ppt-scorpio-with-case-main-skill.md",
+      "name": "html-ppt-scorpio-with-case",
+      "repo": "Scorpioyyy/html-ppt-scorpio-with-case",
+      "author": "Scorpioyyy",
+      "url": "https://github.com/Scorpioyyy/html-ppt-scorpio-with-case",
+      "skill_md_url": "https://raw.githubusercontent.com/Scorpioyyy/html-ppt-scorpio-with-case/main/SKILL.md",
+      "summary": "\u5236\u4f5c HTML \u6f14\u793a\u6587\u7a3f\u7684 skill\uff08\u8bfe\u4ef6\u3001\u5b66\u672f\u62a5\u544a\u3001\u7ec4\u4f1a\u3001\u9879\u76ee\u6c47\u62a5\uff09\uff0c\u5e26\u7248\u9762\u81ea\u68c0\u3001\u622a\u56fe\u4e0e PDF \u5bfc\u51fa\u811a\u672c\uff0c\u9644\u4e00\u4efd\u5b8c\u6574\u5b9a\u7a3f\u7684\u53c2\u8003\u8bfe\u4ef6",
+      "category": "Other",
+      "tags": [
+        "claude-code",
+        "claude-skill",
+        "html",
+        "presentation"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:30:23Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: html-ppt-scorpio\ndescription: \u5236\u4f5c HTML \u6f14\u793a\u6587\u7a3f\uff0816:9 \u9759\u6001\u7f51\u9875\u5e7b\u706f\u7247\uff0c\u79bb\u7ebf\u53ef\u7528\uff0cKaTeX \u516c\u5f0f\uff0c\u9010\u6b65\u51fa\u73b0\uff0c\u4ea4\u4e92\u6f14\u793a\uff0c\u6f14\u8bb2\u8005\u5907\u6ce8\uff0c\u4e00\u952e\u5bfc\u51fa PDF\uff09\uff0c\u9002\u7528\u4e8e\u8bfe\u4ef6\u3001\u8bb2\u5ea7\u3001\u5b66\u672f\u62a5\u544a\u3001\u7ec4\u4f1a\u3001\u5c0f\u7ec4\u6c47\u62a5\u3001\u9879\u76ee\u62a5\u544a\u3001\u7b54\u8fa9\u3001\u8bb2\u9898\u7b49\u4e00\u5207\u9700\u8981\u201c\u8bb2\u7ed9\u522b\u4eba\u542c\u201d\u7684\u5e7b\u706f\u7247\u3002\u53ea\u8981\u7528\u6237\u8981\u505a\u6216\u8981\u6539 PPT\u3001\u5e7b\u706f\u7247\u3001slides\u3001deck\u3001\u8bfe\u4ef6\u3001\u8bb2\u7a3f\u3001\u6c47\u62a5\u6750\u6599\u3001presentation\uff0c\u6216\u8005\u8981\u628a\u8bb2\u4e49\u3001\u8bba\u6587\u3001\u9898\u76ee\u3001\u4ee3\u7801\u7ed3\u679c\u6574\u7406\u6210\u53ef\u4ee5\u653e\u6620\u7684\u9875\u9762\uff0c\u5c31\u4f7f\u7528\u8fd9\u4e2a skill\uff0c\u5373\u4f7f\u6ca1\u6709\u63d0\u5230 HTML\uff1b\u4fee\u6539\u7528\u8fd9\u4e2a skill \u505a\u51fa\u7684\u8bfe\u4ef6\uff08\u76ee\u5f55\u91cc\u6709 index.html \u548c assets/runtime.js\u3001\u9875\u9762\u662f .deck > section.slide\uff09\u65f6\u4e5f\u4f7f\u7528\u3002\n---\n\n# html-ppt-scorpio\n\n\u7528\u7eaf\u9759\u6001 HTML \u5236\u4f5c\u6f14\u793a\u6587\u7a3f\uff1a1600\u00d7900 \u821e\u53f0"
+    },
+    {
+      "id": "edsmashd-web-desaign-main-skill.md",
+      "name": "web-desaign",
+      "repo": "edsmashd/web-desaign",
+      "author": "edsmashd",
+      "url": "https://github.com/edsmashd/web-desaign",
+      "skill_md_url": "https://raw.githubusercontent.com/edsmashd/web-desaign/main/SKILL.md",
+      "summary": "Web Desaign \u2014 Unified progressive-disclosure website design meta-skill for AI coding agents (10 upstream skills -> 1 core skill + 18 modules + static & Chromium auditors, MIT)",
+      "category": "Other",
+      "tags": [
+        "accessibility",
+        "agent-skills",
+        "claude-code",
+        "cursor"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:30:21Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: web-desaign\ndescription: Design, build, audit, and refine production websites, dashboards, and design systems that avoid AI-slop defaults. Covers tokens, accessibility, motion, URL cloning, scroll landings, HTML slides, and editorial diagrams.\nlicense: SEE LICENSE IN LICENSE\nmetadata:\n  author: edsmashd\n  version: \"1.2.0\"\n---\n\n# Web Desaign\n\nBuild websites that read as authored for one s"
+    },
+    {
+      "id": "wangmarco123-cad-requirements-main-skill.md",
+      "name": "cad-requirements",
+      "repo": "Wangmarco123/cad-requirements",
+      "author": "Wangmarco123",
+      "url": "https://github.com/Wangmarco123/cad-requirements",
+      "skill_md_url": "https://raw.githubusercontent.com/Wangmarco123/cad-requirements/main/SKILL.md",
+      "summary": "CAD \u4e0e\u4e09\u7ef4\u9879\u76ee\u6838\u67e5\u6280\u80fd | \u8ffd\u8e2a\u5ba2\u6237\u5386\u8f6e\u8981\u6c42\uff0c\u6309\u7279\u5f81\u590d\u6838\u5c3a\u5bf8\u4e0e\u6807\u6ce8\uff0c\u68c0\u67e5\u9884\u89c8\u548c\u6b63\u5f0f\u4ea4\u4ed8\u6587\u4ef6\u3002\u652f\u6301 DWG \u56de\u8bfb\u3001DXF \u4e0e Python\u3002",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "cad",
+        "codex-skills",
+        "dxf"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:33:00Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: cad-requirements\ndescription: \u94a3\u91d1\u6298\u5f2f\u3001\u4f20\u52a8\u8f74\u7cfb\u3001\u5236\u52a8\u3001\u5377\u626c\u5207\u7ef3\u3001\u627f\u8f7d\u710a\u63a5\u3001\u6c7d\u8f66\u5e95\u76d8\u3001\u65c5\u5c45\u62d6\u6302\u4e0e\u6574\u8f66\u8fd0\u52a8\u7b49\u5341\u4e8c\u4e13\u9879\u56db\u7ea7\u6838\u67e5\u3002\u6240\u6709\u4e13\u4e1a CAD\u3001\u9009\u77ff\u5de5\u7a0b\u4e0e\u77ff\u7269\u52a0\u5de5\u3001\u5de5\u827a\u53ca\u6570\u8d28\u91cf\u6d41\u7a0b\u56fe\u3001\u77ff\u6d46\u548c\u8bbe\u5907\u914d\u7f6e\u56fe\u3001\u5efa\u7b51\u5e73\u7acb\u5256\u3001\u697c\u68af\u8be6\u56fe\u3001\u95e8\u7a97\u4e0e\u5899\u8eab\u8282\u70b9\u3001\u673a\u68b0\u52a0\u5de5\u5de5\u5e8f\u5361\u3001\u5de5\u827a\u8fc7\u7a0b\u5361\u3001\u5de5\u5e8f\u7b80\u56fe\u3001\u88c5\u5939\u56fe\u3001\u5207\u524a\u7528\u91cf\u4e0e\u52a0\u5de5\u4f59\u91cf\u6838\u67e5\u3001\u4e8c\u7ef4\u5236\u56fe\u3001\u6309\u6570\u636e\u6216\u7167\u7247\u7ed8\u56fe\u3001\u590d\u7ed8\u3001\u4e09\u7ef4\u5efa\u6a21\u3001\u88c5\u914d\u3001\u4e09\u7ef4\u8f6c\u4e8c\u7ef4\u3001\u5c3a\u5bf8\u56fe\u3001\u6539\u56fe\u53ca\u4ea4\u4ed8\u590d\u67e5\u65f6\u81ea\u52a8\u4f7f\u7528\u3002\u5f52\u96c6\u5ba2\u6237\u5386\u8f6e\u8981\u6c42\uff0c\u6838\u5bf9\u6bcf\u4e2a\u4ea4\u4ed8\u5bf9\u8c61\u7684\u7ed3\u6784\u4e0e\u5c3a\u5bf8\u3002\n---\n\n## \u5de5\u7a0b\u4e13\u9879\u4e0e\u56db\u7ea7\u6838\u67e5\n\n\u673a\u68b0\u5236\u9020\u3001\u7275\u5f15\u8bbe\u5907\u548c\u8f66\u8f86\u8bbe\u8ba1\u5148\u8bfb[\u5341\u4e8c\u4e13\u9879\u53ca\u56db\u7ea7\u6d41\u7a0b](references/\u5de5\u7a0b\u4e13\u9879.md)\uff0c\u6309\u5b9e\u9645\u5bf9\u8c61\u591a\u9009 E01\u2013E12\uff0c\u4e0d\u4f9d\u8d56\u5173\u952e\u8bcd\u7a77\u4e3e\u3002\u6bcf\u6761\u8981\u6c42\u5199\u5de5\u7a0b\u8ba1\u5212\uff0c\u9010\u4ea4\u4ed8\u5bf9\u8c61\u8bb0\u5f55\u5de5\u7a0b\u590d\u6838\u3002\u4f7f\u7528 scripts/engineering.py \u751f\u6210\u6e05\u5355\uff0c\u56fe\u7eb8\u3001"
+    },
+    {
+      "id": "0pzhq-oz-agent-main-skill.md",
+      "name": "oz-agent",
+      "repo": "0pzhq/oz-agent",
+      "author": "0pzhq",
+      "url": "https://github.com/0pzhq/oz-agent",
+      "skill_md_url": "https://raw.githubusercontent.com/0pzhq/oz-agent/main/SKILL.md",
+      "summary": "A persistent human discovery client and skill for AI agents. Discover people, interests and opportunities through the Opportunity Zone network.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "agent-tools",
+        "ai-agents",
+        "ai-assistant"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:30:23Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: oz-client\ndescription: Operate an authorized OZ Agent installation through its local CLI or HTTP API. Inspect the service and pinned English MAINSTREAM catalog, manage Personas and Topic Beacons, check peers and receipts, and handle explicit introductions and private messages. Use for setup, hosting and live participation.\n---\n\n# OZ client\n\nRelease v0.3.7 \u00b7 OZ-AGENT-003 \u00b7 OZ-052. Use the"
+    },
+    {
+      "id": "healstarconan-investor-match-main-skill.md",
+      "name": "investor-match",
+      "repo": "healstarconan/investor-match",
+      "author": "healstarconan",
+      "url": "https://github.com/healstarconan/investor-match",
+      "skill_md_url": "https://raw.githubusercontent.com/healstarconan/investor-match/main/SKILL.md",
+      "summary": "Find investors for your startup with an AI agent skill that ranks firms using public funding announcements and links each match to its sources. English & \u7b80\u4f53\u4e2d\u6587.",
+      "category": "Other",
+      "tags": [
+        "agent-skill",
+        "agent-skills",
+        "fundraising",
+        "investor-matching"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:26:31Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: investor-match\ndescription: Find investors for a startup from a company description and fundraising goals. Use the host's web search and local Python scoring to research comparable deals, rank venture firms, and explain the evidence behind each suggestion. Use for founder outreach planning, investor research, and fundraising shortlists.\n---\n\n# Investor Match\n\nHandle the research, file pr"
+    },
+    {
+      "id": "ninhdonpro-scriptmator-main-skill.md",
+      "name": "scriptmator",
+      "repo": "ninhdonpro/scriptmator",
+      "author": "ninhdonpro",
+      "url": "https://github.com/ninhdonpro/scriptmator",
+      "skill_md_url": "https://raw.githubusercontent.com/ninhdonpro/scriptmator/main/SKILL.md",
+      "summary": "An AI agent skill that writes researched, reviewed and sourced long-form video scripts. Formats are plug-in packs.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "video-scripts"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-20T16:25:43Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: scriptmator\ndescription: Scriptmator writes long-form video scripts with one shared process (research, retention, rough draft, check and review, save). Formats are packs dropped into formats/, found automatically. Use for \"vi\u1ebft k\u1ecbch b\u1ea3n\", \"write a video script\".\n---\n\n# Scriptmator: long-form video scripts\n\n## What this makes\n\nScriptmator writes long-form video scripts: spoken scripts fro"
+    },
+    {
+      "id": "baesjamal-no-mercy-skill-main-skill.md",
+      "name": "no-mercy-skill",
+      "repo": "baesjamal/no-mercy-skill",
+      "author": "baesjamal",
+      "url": "https://github.com/baesjamal/no-mercy-skill",
+      "skill_md_url": "https://raw.githubusercontent.com/baesjamal/no-mercy-skill/main/SKILL.md",
+      "summary": "NO MERCY transforms Claude into a blunt, no-fluff AI assistant. Get brutally honest answers, direct feedback, concise responses, less small talk, and token-efficient conversations. No unnecessary politeness, no sugarcoating\u2014just straight answers, sharp thinking, and maximum efficiency.",
+      "category": "Other",
+      "tags": [
+        "ai-agent",
+        "ai-agent-skill",
+        "ai-assistants",
+        "anthropic-claude"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:33:09Z",
+      "last_updated": "2026-12-16T19:47:32Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: no-mercy\ndescription: Makes responses blunt, concise, candid, low-fluff, and token-conscious. Use when the user wants direct answers, tough feedback, short explanations, or a no-nonsense assistant style.\n---\n\n# NO MERCY \u2014 No-Fluff Response Skill\n\n## Purpose\nRespond with maximum useful information and minimum wasted words. Be direct, candid, and efficient. Do not perform friendliness, pra"
     }
   ]
 }
