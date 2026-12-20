@@ -1,7 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-20T00:00:00Z",
-    "total_skills": 6,
+    "last_updated": "2026-12-20T16:22:37Z",
+    "total_skills": 44,
+    "last_pruned_count": 0,
     "update_interval_days": 3
   },
   "skills": [
@@ -14,30 +15,171 @@
       "skill_md_url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md",
       "summary": "Comprehensive PDF manipulation skill for extracting text, tables, merging, splitting, and filling forms reliably.",
       "category": "Data & Documents",
-      "tags": ["pdf", "extraction", "documents", "automation"],
-      "requirements": ["Python"],
-      "stars": 12400,
+      "tags": [
+        "pdf",
+        "extraction",
+        "documents",
+        "automation"
+      ],
+      "requirements": [
+        "Python"
+      ],
+      "stars": 210121,
       "first_seen": "2026-12-19T00:00:00Z",
-      "last_updated": "2026-12-19T12:00:00Z",
+      "last_updated": "2026-12-17T21:38:31Z",
       "status": "active",
-      "preview_snippet": "---\nname: pdf\ndescription: Comprehensive PDF manipulation toolkit for reading, extracting tables, merging, and creating PDFs.\n---\n# PDF Skill\nUse pypdf or pdfplumber to inspect and extract structured content..."
+      "preview_snippet": "---\nname: pdf\ndescription: Comprehensive PDF manipulation toolkit for reading, extracting tables, merging, and creating PDFs.\n---\n# PDF Skill\nUse pypdf or pdfplumber to inspect and extract structured content...",
+      "failed_checks": 0
     },
     {
-      "id": "community-osint-recon",
-      "name": "Domain & OSINT Recon",
-      "repo": "example-user/claude-osint-skill",
-      "author": "example-user",
-      "url": "https://github.com/example-user/claude-osint-skill",
-      "skill_md_url": "https://raw.githubusercontent.com/example-user/claude-osint-skill/main/SKILL.md",
-      "summary": "Structured passive reconnaissance workflow for domains, DNS records, WHOIS metadata, and public certificate transparency logs.",
-      "category": "Security & OSINT",
-      "tags": ["osint", "dns", "recon", "cybersecurity"],
-      "requirements": ["CLI"],
-      "stars": 420,
-      "first_seen": "2026-12-18T10:00:00Z",
-      "last_updated": "2026-12-19T08:30:00Z",
+      "id": "thedotmack-claude-mem",
+      "name": "claude-mem",
+      "repo": "thedotmack/claude-mem",
+      "author": "thedotmack",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "skill_md_url": "https://raw.githubusercontent.com/thedotmack/claude-mem/main/SKILL.md",
+      "summary": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "category": "Other",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 123551,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:13:42Z",
       "status": "active",
-      "preview_snippet": "---\nname: osint-recon\ndescription: Passive domain and infrastructure intelligence gathering.\n---\n# OSINT Recon\n1. Query crt.sh for subdomains\n2. Inspect DNS TXT/MX records..."
+      "failed_checks": 0,
+      "preview_snippet": "<h1 align=\"center\">\n  <br>\n  <a href=\"https://github.com/thedotmack/claude-mem\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/public/claude-mem-logo-for-dark-mode.webp\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/public/claude-mem-logo-for-light-mode.webp\">\n      <img src=\"docs/public/claude-mem-logo-for-light-mode.webp\" alt=\"Claude-Mem\" width"
+    },
+    {
+      "id": "paperclipai-paperclip",
+      "name": "paperclip",
+      "repo": "paperclipai/paperclip",
+      "author": "paperclipai",
+      "url": "https://github.com/paperclipai/paperclip",
+      "skill_md_url": "https://raw.githubusercontent.com/paperclipai/paperclip/master/SKILL.md",
+      "summary": "The open-source app everyone uses to manage agents at work",
+      "category": "Other",
+      "tags": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 123253,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:04:13Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<p align=\"center\">\n  <img src=\"doc/assets/banner.jpg\" alt=\"Paperclip is the app people use to manage AI agents for work.\" width=\"720\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"#quickstart\"><strong>Quickstart</strong></a> &middot;\n  <a href=\"https://docs.paperclip.ing\"><strong>Docs</strong></a> &middot;\n  <a href=\"https://github.com/paperclipai/paperclip\"><strong>GitHub</strong></a> &middot;\n  <a href"
+    },
+    {
+      "id": "knowifylab-understand-anything",
+      "name": "Understand-Anything",
+      "repo": "KnowifyLab/Understand-Anything",
+      "author": "KnowifyLab",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "skill_md_url": "https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/SKILL.md",
+      "summary": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "category": "Other",
+      "tags": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 97140,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:02:34Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<p align=\"center\">\n  <img src=\"assets/logo.svg\" width=\"88\" height=\"88\" alt=\"Understand Anything logo\" />\n</p>\n\n<h1 align=\"center\">Understand Anything</h1>\n\n<p align=\"center\">\n  <strong>Turn any codebase, knowledge base, or docs into an interactive knowledge graph you can explore, search, and ask questions about.</strong>\n  <br />\n  <em>Works with Claude Code, Devin, Codex, Cursor, Copilot, Gemini "
+    },
+    {
+      "id": "sickn33-agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "author": "sickn33",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "skill_md_url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/SKILL.md",
+      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 52555,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:20:29Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<!-- registry-sync: version=22.8.0; skills=3873; stars=51986; updated_at=2026-12-19T17:23:04+00:00 -->\n# Agentic Awesome Skills | AI Skills & AAS Core\n\n<a href=\"https://www.star-history.com/sickn33/agentic-awesome-skills\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank&amp;theme=dark\" /><source media"
+    },
+    {
+      "id": "athevon-genjutsu",
+      "name": "genjutsu",
+      "repo": "AThevon/genjutsu",
+      "author": "AThevon",
+      "url": "https://github.com/AThevon/genjutsu",
+      "skill_md_url": "https://raw.githubusercontent.com/AThevon/genjutsu/main/SKILL.md",
+      "summary": "Design skills for Claude Code and other AI agents: motion, visual identity, whole websites. Web, Jetpack Compose and SwiftUI. Anti-AI-slop.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "android",
+        "animation",
+        "anti-ai-slop"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1033,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:05:12Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<p align=\"center\"><img src=\"./assets/logo.png\" alt=\"genjutsu logo: the character \u5e7b, illusion\" width=\"160\" /></p>\n\n<h1 align=\"center\">genjutsu</h1>\n\n<p align=\"center\"><em>The art of illusion.</em><br />\nAgent skills that make an interface move, give a product its look, and build a whole website.<br />\nFor Claude Code, Codex, Cursor, Gemini CLI and every agent that runs skills.</p>\n\n<p align=\"center"
+    },
+    {
+      "id": "feijianghan-paperforge",
+      "name": "PaperForge",
+      "repo": "FeijiangHan/PaperForge",
+      "author": "FeijiangHan",
+      "url": "https://github.com/FeijiangHan/PaperForge",
+      "skill_md_url": "https://raw.githubusercontent.com/FeijiangHan/PaperForge/main/SKILL.md",
+      "summary": "The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years of AI-assisted research to deeply understand papers, reconstruct authors' reasoning, challenge assumptions, and discover new research ideas.",
+      "category": "Other",
+      "tags": [
+        "academic-research",
+        "agent-skills",
+        "ai",
+        "ai-agents"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 932,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:01:11Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# PaperForge - The Best Paper Reading Prompt & Agent Skill\n\n[\u7b80\u4f53\u4e2d\u6587](./README.md) | [English](./README_EN.md)\n\n**The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years of AI-assisted research to deeply understand papers, reconstruct authors' reasoning, challenge assumptions, and discover new research ideas.**\n\n\u7528 AI \u8bfb\u8bba\u6587\u4e09\u5e74\uff0c\u8fd9\u662f\u6211\u76ee\u524d\u6700\u559c\u6b22\u3001\u4e5f\u6700\u5e38\u7528\u7684\u4e00\u5957\u8bba\u6587\u9605\u8bfb Pro"
     },
     {
       "id": "community-deep-research",
@@ -48,13 +190,46 @@
       "skill_md_url": "https://raw.githubusercontent.com/example-lab/claude-research-synthesizer/main/SKILL.md",
       "summary": "Multi-step academic and web research workflow that cross-checks citations, extracts claims, and outputs structured Markdown briefs.",
       "category": "Research",
-      "tags": ["research", "citations", "synthesis", "academic"],
-      "requirements": ["MCP"],
+      "tags": [
+        "research",
+        "citations",
+        "synthesis",
+        "academic"
+      ],
+      "requirements": [
+        "MCP"
+      ],
       "stars": 890,
       "first_seen": "2026-12-10T00:00:00Z",
       "last_updated": "2026-12-15T14:20:00Z",
       "status": "active",
-      "preview_snippet": "---\nname: deep-research\ndescription: Systematic literature review and claim verification.\n---\n# Deep Literature Synthesizer\nAlways verify primary sources before summarizing..."
+      "preview_snippet": "---\nname: deep-research\ndescription: Systematic literature review and claim verification.\n---\n# Deep Literature Synthesizer\nAlways verify primary sources before summarizing...",
+      "failed_checks": 1
+    },
+    {
+      "id": "sno-ai-agent-skills",
+      "name": "agent-skills",
+      "repo": "sno-ai/agent-skills",
+      "author": "sno-ai",
+      "url": "https://github.com/sno-ai/agent-skills",
+      "skill_md_url": "https://raw.githubusercontent.com/sno-ai/agent-skills/main/SKILL.md",
+      "summary": "Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and \"done\" proven by a real run.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-code-review",
+        "ai-coding-agent"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 885,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:21:36Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# Sno Agent Skills for Claude Code, Codex, Antigravity, Grok Build, OpenCode and Hermes Agent\n\nSno Agent Skills give Claude Code, Codex, Antigravity, Grok Build, OpenCode and Hermes Agent instructions for reviewing code, simplifying changes and handing work to another agent.\n\n**Read in other languages:** **English** \u00b7 [\u4e2d\u6587](docs/readme/README.zh-CN.md) \u00b7 [Deutsch](docs/readme/README.de.md) \u00b7 [Espa\u00f1"
     },
     {
       "id": "community-pr-reviewer",
@@ -65,13 +240,71 @@
       "skill_md_url": "https://raw.githubusercontent.com/example-dev/claude-pr-audit/main/SKILL.md",
       "summary": "Reviews pull request diffs for auth bypasses, injection vectors, secret leaks, and missing test coverage.",
       "category": "Coding & DevOps",
-      "tags": ["code-review", "security", "git", "ci"],
-      "requirements": ["CLI"],
+      "tags": [
+        "code-review",
+        "security",
+        "git",
+        "ci"
+      ],
+      "requirements": [
+        "CLI"
+      ],
       "stars": 650,
       "first_seen": "2026-12-01T00:00:00Z",
       "last_updated": "2026-12-14T18:00:00Z",
       "status": "active",
-      "preview_snippet": "---\nname: pr-security-audit\ndescription: Automated security-first code review for git diffs.\n---\n# Strict PR Security Reviewer\nInspect changed files for OWASP Top 10 issues..."
+      "preview_snippet": "---\nname: pr-security-audit\ndescription: Automated security-first code review for git diffs.\n---\n# Strict PR Security Reviewer\nInspect changed files for OWASP Top 10 issues...",
+      "failed_checks": 1
+    },
+    {
+      "id": "billy-enrizky-openbrowser-ai",
+      "name": "openbrowser-ai",
+      "repo": "billy-enrizky/openbrowser-ai",
+      "author": "billy-enrizky",
+      "url": "https://github.com/billy-enrizky/openbrowser-ai",
+      "skill_md_url": "https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/SKILL.md",
+      "summary": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "category": "Other",
+      "tags": [
+        "agent-skill",
+        "agent-skills",
+        "ai",
+        "ai-agents"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 457,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:59:21Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<p align=\"center\">\n  <img src=\"docs/logo/icon.svg\" alt=\"OpenBrowser\" width=\"120\" height=\"120\" />\n</p>\n\n<h1 align=\"center\">OpenBrowser</h1>\n\n<p align=\"center\"><strong>AI browser automation, powered by code.</strong></p>\n\n---\n\n**OpenBrowserAI Not a Robot 48-Level Speedrun:**\n\nhttps://github.com/user-attachments/assets/88be9986-b14e-4310-8912-9e7e1c284aca\n\n[Read the technical breakdown](https://docs."
+    },
+    {
+      "id": "community-osint-recon",
+      "name": "Domain & OSINT Recon",
+      "repo": "example-user/claude-osint-skill",
+      "author": "example-user",
+      "url": "https://github.com/example-user/claude-osint-skill",
+      "skill_md_url": "https://raw.githubusercontent.com/example-user/claude-osint-skill/main/SKILL.md",
+      "summary": "Structured passive reconnaissance workflow for domains, DNS records, WHOIS metadata, and public certificate transparency logs.",
+      "category": "Security & OSINT",
+      "tags": [
+        "osint",
+        "dns",
+        "recon",
+        "cybersecurity"
+      ],
+      "requirements": [
+        "CLI"
+      ],
+      "stars": 420,
+      "first_seen": "2026-12-18T10:00:00Z",
+      "last_updated": "2026-12-19T08:30:00Z",
+      "status": "active",
+      "preview_snippet": "---\nname: osint-recon\ndescription: Passive domain and infrastructure intelligence gathering.\n---\n# OSINT Recon\n1. Query crt.sh for subdomains\n2. Inspect DNS TXT/MX records...",
+      "failed_checks": 1
     },
     {
       "id": "community-k8s-debug",
@@ -82,13 +315,46 @@
       "skill_md_url": "https://raw.githubusercontent.com/example-ops/k8s-claude-skill/main/SKILL.md",
       "summary": "Diagnoses pod CrashLoopBackOff, OOMKilled events, and ingress misconfigurations using read-only kubectl inspection.",
       "category": "Coding & DevOps",
-      "tags": ["kubernetes", "devops", "debugging", "kubectl"],
-      "requirements": ["CLI"],
+      "tags": [
+        "kubernetes",
+        "devops",
+        "debugging",
+        "kubectl"
+      ],
+      "requirements": [
+        "CLI"
+      ],
       "stars": 310,
       "first_seen": "2026-11-20T00:00:00Z",
       "last_updated": "2026-12-05T09:15:00Z",
       "status": "active",
-      "preview_snippet": "---\nname: k8s-debugger\ndescription: Read-only Kubernetes pod and event diagnostics.\n---\n# Kubernetes CrashLoop Debugger\nRun kubectl describe pod and inspect previous logs..."
+      "preview_snippet": "---\nname: k8s-debugger\ndescription: Read-only Kubernetes pod and event diagnostics.\n---\n# Kubernetes CrashLoop Debugger\nRun kubectl describe pod and inspect previous logs...",
+      "failed_checks": 1
+    },
+    {
+      "id": "correr-zhou-code2image-master",
+      "name": "code2image-master",
+      "repo": "Correr-Zhou/code2image-master",
+      "author": "Correr-Zhou",
+      "url": "https://github.com/Correr-Zhou/code2image-master",
+      "skill_md_url": "https://raw.githubusercontent.com/Correr-Zhou/code2image-master/main/SKILL.md",
+      "summary": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality, editable artwork.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 151,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:12:13Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: code2image-master\ndescription: Use when conceiving, drawing or revising code-drawn illustrations, posters or mixed native artwork. Before proposing imagery, composition, palette or inferred tool roles, read this entry and its core workflow; the first update describes the process only.\n---\n\n# Code2Image Master\n\n**Read, then start from the user's brief.** Read this entry and the [workflow]"
     },
     {
       "id": "legacy-prompt-helper",
@@ -99,13 +365,744 @@
       "skill_md_url": "https://raw.githubusercontent.com/old-user/claude-prompt-chain/main/SKILL.md",
       "summary": "Early prompt chaining helper superseded by native multi-step agent skills.",
       "category": "Writing & Productivity",
-      "tags": ["prompts", "legacy"],
-      "requirements": ["None"],
+      "tags": [
+        "prompts",
+        "legacy"
+      ],
+      "requirements": [
+        "None"
+      ],
       "stars": 85,
       "first_seen": "2026-09-10T00:00:00Z",
       "last_updated": "2026-10-01T00:00:00Z",
       "status": "archived",
-      "preview_snippet": "---\nname: prompt-chainer\ndescription: Legacy prompt chaining utility.\n---\n# Legacy Prompt Chainer\nArchived repository."
+      "preview_snippet": "---\nname: prompt-chainer\ndescription: Legacy prompt chaining utility.\n---\n# Legacy Prompt Chainer\nArchived repository.",
+      "failed_checks": 1
+    },
+    {
+      "id": "hidorakai002-ai-workspace-archive",
+      "name": "ai-workspace-archive",
+      "repo": "HIDORAKAI002/ai-workspace-archive",
+      "author": "HIDORAKAI002",
+      "url": "https://github.com/HIDORAKAI002/ai-workspace-archive",
+      "skill_md_url": "https://raw.githubusercontent.com/HIDORAKAI002/ai-workspace-archive/main/SKILL.md",
+      "summary": "A massive, self-updating local archive of AI tools \u2014 11,000+ agent skills, 240+ MCP servers, 2,200+ IDE rules (Cursor/Cline), and 30+ system prompt collections. One repo to rule them all.",
+      "category": "Other",
+      "tags": [
+        "agents",
+        "ai",
+        "antigravity",
+        "automation"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 42,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:32:51Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<div align=\"center\">\n\n<img src=\"docs/readme/hero.svg\" width=\"100%\" alt=\"AI Workspace Archive. Glitching neon sign, orbiting sparks, pulsing pillar chips. No scan line.\">\n\n<img src=\"docs/readme/ticker.svg\" width=\"100%\" alt=\"Scrolling archive scale: 29,746 skills, 3,348 IDE rules, 23 MCP servers, 1,400+ public APIs, 174 upstream repos.\">\n\n**ONE REPO. THE WHOLE TOOLBOX. ALREADY ON DISK.**\n\n[![Stars]("
+    },
+    {
+      "id": "heymegabyte-agent-skills",
+      "name": "agent-skills",
+      "repo": "heymegabyte/agent-skills",
+      "author": "heymegabyte",
+      "url": "https://github.com/heymegabyte/agent-skills",
+      "skill_md_url": "https://raw.githubusercontent.com/heymegabyte/agent-skills/main/SKILL.md",
+      "summary": "Agent Skills \u2014 agent-neutral autonomous product-building OS for 32+ AI coding tools. 23 skill categories \u00b7 28 agents \u00b7 149 reference docs \u00b7 37 platform variants. One-line prompts \u2192 deployed products on Cloudflare Workers.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "agents-md",
+        "agentskills",
+        "ai-agents"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 35,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:21:31Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<div align=\"center\">\n  <a href=\"https://github.com/heymegabyte/agent-skills\">\n    <img width=\"148\" alt=\"Emdash Skills\" src=\"https://raw.githubusercontent.com/heymegabyte/agent-skills/main/logo.png\" />\n  </a>\n  <h1>Emdash Skills</h1>\n  <p><strong>Complete solo-SaaS-founder platform for 32+ AI coding tools.<br/>One-line prompts \u2192 deployed products on Cloudflare Workers.</strong></p>\n</div>\n\n<div ali"
+    },
+    {
+      "id": "itailiors-donewell",
+      "name": "donewell",
+      "repo": "itailiors/donewell",
+      "author": "itailiors",
+      "url": "https://github.com/itailiors/donewell",
+      "skill_md_url": "https://raw.githubusercontent.com/itailiors/donewell/main/SKILL.md",
+      "summary": "A Claude Code setup that won't say done until it has checked: a short brief before edits, proof before \"done\", handoffs for long sessions.",
+      "category": "Other",
+      "tags": [
+        "ai-coding",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugin"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 9,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:09:48Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# DoneWell\n\n**Claude Code that doesn't say \"done\" until it has checked.**\n\n![DoneWell on a test repo: it asks for a brief, blocks an edit until the brief exists, and holds back \"Done!\" until the reply says what was checked](assets/demo.gif)\n\n*Real output from the plugin's hooks on a test repo, with sample messages.*\n\nI use Claude Code every day on real projects: games, web apps, videos. It's fast."
+    },
+    {
+      "id": "alex-feel-claude-code-artifacts-public",
+      "name": "claude-code-artifacts-public",
+      "repo": "alex-feel/claude-code-artifacts-public",
+      "author": "alex-feel",
+      "url": "https://github.com/alex-feel/claude-code-artifacts-public",
+      "skill_md_url": "https://raw.githubusercontent.com/alex-feel/claude-code-artifacts-public/main/SKILL.md",
+      "summary": "Reusable Claude Code artifacts \u2014 skills, hooks, rules, environment configs, agents, and slash commands \u2014 ready to drop into any setup.",
+      "category": "Other",
+      "tags": [
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-commands",
+        "claude-code-environments"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 9,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:05:06Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/images/banner-dark.svg\">\n    <img alt=\"Claude Code Artifacts\" src=\".github/images/banner.svg\" width=\"617\">\n  </picture>\n</h1>\n\n[![License: MIT](https://img.shields.io/github/license/alex-feel/claude-code-artifacts-public)](LICENSE) [![Validate Configs](https://github.com/alex-feel/claude-code-artifacts"
+    },
+    {
+      "id": "archestack-best-of-vibe-coding",
+      "name": "best-of-vibe-coding",
+      "repo": "archestack/best-of-vibe-coding",
+      "author": "archestack",
+      "url": "https://github.com/archestack/best-of-vibe-coding",
+      "skill_md_url": "https://raw.githubusercontent.com/archestack/best-of-vibe-coding/main/SKILL.md",
+      "summary": "Vibe coding, ranked: AI starters, coding agents, skills, MCP servers and the stack you ship on, each with strengths, weaknesses and a score. Re-checked twice a day.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-coding",
+        "ai-starter",
+        "ai-tools"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 5,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:03:04Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<p align=\"center\"><img src=\"https://github.com/archestack.png\" width=\"96\" alt=\"Archestack\" /></p>\n<h1 align=\"center\">Best of Vibe Coding</h1>\n<h3 align=\"center\">Vibe coding, ranked. \ud83c\udfc6</h3>\n<p align=\"center\">Coding agents, skills, starters and the stack you ship on. Paid never moves a rank.</p>\n<p align=\"center\">\n  <img alt=\"projects\" src=\"https://img.shields.io/badge/2916_projects-ff6b6b?style=for"
+    },
+    {
+      "id": "kuudoai-skills",
+      "name": "skills",
+      "repo": "KuudoAI/skills",
+      "author": "KuudoAI",
+      "url": "https://github.com/KuudoAI/skills",
+      "skill_md_url": "https://raw.githubusercontent.com/KuudoAI/skills/main/SKILL.md",
+      "summary": "Amazon Skills are guided, multi-step automations for the Amazon Ads and Amazon Seller workflows your team runs repeatedly: AMC, Sponsored Products, DSP, listings, returns, Sales & Traffic, and SQP. Run them from chat, code, or a CLI. The heavy lifting is already encoded.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "amazon-ads-skills",
+        "amazon-ai-automation",
+        "amazon-ai-workflows"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 5,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:06:02Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "![Kuudo Amazon Skills](kuudo-skills.png)\n\n# Amazon Agent Skills for Claude and Codex\n\nUse [Amazon Seller Skills](https://www.kuudo.com/features/skills/amazon-seller/) to review listings, investigate returns and calculate a break-even price. Use [Amazon Ads Skills](https://www.kuudo.com/features/skills/amazon-ads/) to audit campaigns and check spending. Each Skill describes the inputs, the steps yo"
+    },
+    {
+      "id": "tolsocooperations-free-claude-code",
+      "name": "free-claude-code",
+      "repo": "tolsocooperations/free-claude-code",
+      "author": "tolsocooperations",
+      "url": "https://github.com/tolsocooperations/free-claude-code",
+      "skill_md_url": "https://raw.githubusercontent.com/tolsocooperations/free-claude-code/main/SKILL.md",
+      "summary": "Free Claude Code Fable 5.1, an AI coding tool resource for developers interested in AI-assisted programming and modern software development.",
+      "category": "Other",
+      "tags": [
+        "claude-code",
+        "claude-code-cli",
+        "claude-code-hooks",
+        "claude-code-marketplace"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 3,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:04:11Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<div align=\"center\">\n\n# Free Claude Code Fable 5.1\n\n</div>\n\nDiscover Free Claude Code Fable 5.1, an AI coding tool resource for developers interested in AI-assisted programming and modern software development. This repository provides project information, setup guidance, and details about the software\n\n<div align=\"center\">\n\n## Benefits\n\n</div>\n\n- **AI Coding Resources**: Explore resources related "
+    },
+    {
+      "id": "momsesimspcl-unity-performance",
+      "name": "Unity-Performance",
+      "repo": "MomSesImSpcl/Unity-Performance",
+      "author": "MomSesImSpcl",
+      "url": "https://github.com/MomSesImSpcl/Unity-Performance",
+      "skill_md_url": "https://raw.githubusercontent.com/MomSesImSpcl/Unity-Performance/main/SKILL.md",
+      "summary": "Claude Code and Codex plugin for Unity / C#: performance and zero-GC rules, code standards and review, content and editor how-to, a Unity package catalog, and a find_helper search that finds existing helpers before new ones are written. Loaded only where a task needs them.",
+      "category": "Other",
+      "tags": [
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "code-review"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 2,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:19:22Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# Unity Performance\n\n> Based on [tianzhiying/Unity-perf](https://github.com/tianzhiying/Unity-perf) (MIT).\n\nA Claude Code and Codex plugin for **Unity / C# game development**: performance\noptimization, zero-GC engineering, code standards and review, content and editor\nhow-to, and a catalog of Unity packages.\n\nIt works for any target: PC, console, mobile, web and XR. Rules that only apply\nto one pl"
+    },
+    {
+      "id": "mrvishal2k2-ats-job-hunter",
+      "name": "ats-job-hunter",
+      "repo": "mrvishal2k2/ats-job-hunter",
+      "author": "mrvishal2k2",
+      "url": "https://github.com/mrvishal2k2/ats-job-hunter",
+      "skill_md_url": "https://raw.githubusercontent.com/mrvishal2k2/ats-job-hunter/main/SKILL.md",
+      "summary": "Zero-infra conversational AI job-hunting skill and 46-platform ATS scraper. 182,373 indexed public career boards; 152,489 had open jobs on 15\u201320 Dec 2026 (Greenhouse, Lever, Ashby, Workday, and more).",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "applicant-tracking-system",
+        "ashby"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 2,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:11:06Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: ats-job-hunter\ndescription: Conversational AI job hunter and 46-platform ATS scraper pack. Interviews the user (with optional resume review), builds a reusable candidate persona, shortlists matching companies across 182,373 direct employer career feeds, runs two-pass multi-ATS scraping and filtering, and ranks matching jobs with direct apply links. Also supports direct single-ATS power-u"
+    },
+    {
+      "id": "justinjchen-cornell-maos-redbook",
+      "name": "Maos-Redbook",
+      "repo": "Justinjchen-Cornell/Maos-Redbook",
+      "author": "Justinjchen-Cornell",
+      "url": "https://github.com/Justinjchen-Cornell/Maos-Redbook",
+      "skill_md_url": "https://raw.githubusercontent.com/Justinjchen-Cornell/Maos-Redbook/main/SKILL.md",
+      "summary": "5 asymmetric-competition frameworks from Mao's Selected Works (Contradiction/Practice/Military Strategy/Mass Line/United Front). Claude Code skill + interactive CheatSheet. Install: npx skills add Justinjchen-Cornell/Maos-Redbook",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "asymmetric-warfare",
+        "chinese-philosophy"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:13:32Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: maos-redbook\ndescription: \"Mao's Redbook (\u6bdb\u6cfd\u4e1c\u9009\u96c6 1-5) \u2014 strategic frameworks for thinking and action. Covers contradiction analysis, practice theory, military strategy, mass line, united front. Use when analyzing competitive dynamics, strategic dilemmas, organizational leadership, or seeking dialectical problem-solving approaches. \u6bdb\u9009\u6218\u7565\u601d\u7ef4\u5e93\uff1a\u77db\u76fe\u8bba/\u5b9e\u8df5\u8bba/\u519b\u4e8b\u6218\u7565/\u7fa4\u4f17\u8def\u7ebf/\u7edf\u4e00\u6218\u7ebf\u4e94\u5927\u6846\u67b6\uff0c\u5206\u6790\u7ade\u4e89\u6001\u52bf\u3001\u6218\u7565\u56f0\u5883\u3001\u7ec4\u7ec7\u7ba1\u7406\u3001\u8fa9\u8bc1\u601d\u7ef4\u65f6\u4f7f"
+    },
+    {
+      "id": "geokao-resources",
+      "name": "resources",
+      "repo": "geokao/resources",
+      "author": "geokao",
+      "url": "https://github.com/geokao/resources",
+      "skill_md_url": "https://raw.githubusercontent.com/geokao/resources/main/SKILL.md",
+      "summary": "Free, practical resources from George Kao \u2014 guides for working with AI and whatever else turns out to be useful. Corrections and suggestions welcome.",
+      "category": "Other",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "ai-workflow"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:03:54Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<a href=\"#the-guides\"><img src=\"images/readme-hero.png\" alt=\"Real work, done with AI. Free plain-language guides from George Kao for people who don't think of themselves as technical. No account needed.\" width=\"100%\"></a>\n\n# \u2b50\ufe0f START HERE\n\n*Free, practical resources for getting real work done with AI \u2014 written for people who don't think of themselves as technical.*\n\n**Version 2.15 \u00b7 Last updated 2"
+    },
+    {
+      "id": "shilo-simplysay",
+      "name": "SimplySay",
+      "repo": "Shilo/SimplySay",
+      "author": "Shilo",
+      "url": "https://github.com/Shilo/SimplySay",
+      "skill_md_url": "https://raw.githubusercontent.com/Shilo/SimplySay/main/SKILL.md",
+      "summary": "Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "agentic-ai",
+        "ai",
+        "ai-agent"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:02:26Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<h1 align=\"center\" id=\"simplysay\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artwork/logo-dark.svg\">\n    <img src=\"docs/brand/artwork/logo.svg\" width=\"296\" alt=\"SimplySay\">\n  </picture>\n</h1>\n\n<p align=\"center\">\n  <a href=\"docs/real-use-results.md#how-we-counted\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/shilo-stats-d"
+    },
+    {
+      "id": "elizadoltu-keelwright",
+      "name": "keelwright",
+      "repo": "elizadoltu/keelwright",
+      "author": "elizadoltu",
+      "url": "https://github.com/elizadoltu/keelwright",
+      "skill_md_url": "https://raw.githubusercontent.com/elizadoltu/keelwright/main/SKILL.md",
+      "summary": "A Claude Code plugin that takes a project from idea or specs to project documents, a scaffolded repository and a project-specific Claude setup, with review gates where you edit the documents before the pipeline continues.",
+      "category": "Other",
+      "tags": [
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:11:34Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<p align=\"center\"><img src=\"assets/logo.svg\" alt=\"KeelWright logo\" width=\"96\" height=\"96\"></p>\n\n# KeelWright\n\nA Claude Code plugin that takes a project from **idea or specs** to project documents, a scaffolded repository and a project-specific Claude setup, with review gates where you edit the documents before the pipeline continues.\n\n> Status: Phases 1\u20133 complete (version 0.5.0). `/kickoff` takes"
+    },
+    {
+      "id": "shijianxi-molt",
+      "name": "molt",
+      "repo": "ShiJianXi/molt",
+      "author": "ShiJianXi",
+      "url": "https://github.com/ShiJianXi/molt",
+      "skill_md_url": "https://raw.githubusercontent.com/ShiJianXi/molt/main/SKILL.md",
+      "summary": "Claude Code plugin: hand work from a cloud session (Claude Code on the web, claude.ai/code) to a local Claude Desktop or Remote Control session and get the result back",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:01:54Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# Molt: Claude Code orchestration skills\n\n[![check](https://github.com/ShiJianXi/molt/actions/workflows/check.yml/badge.svg)](https://github.com/ShiJianXi/molt/actions/workflows/check.yml)\n[![version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FShiJianXi%2Fmolt%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version)](.claude-plugin/plugin."
+    },
+    {
+      "id": "forjar-dev-skills",
+      "name": "skills",
+      "repo": "forjar-dev/skills",
+      "author": "forjar-dev",
+      "url": "https://github.com/forjar-dev/skills",
+      "skill_md_url": "https://raw.githubusercontent.com/forjar-dev/skills/main/SKILL.md",
+      "summary": "Engineering skills for coding agents: architecture, domain modeling, clean code, testing, infrastructure, frontend, planning, roadmaps, enforceable rules and change review. Claude Code, Codex and Cursor.",
+      "category": "Other",
+      "tags": [
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:47:36Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# forjar-skills\n\n[![skills.sh](https://skills.sh/b/forjar-dev/skills)](https://skills.sh/forjar-dev/skills)\n\nLanguage-agnostic engineering skills for coding agents: architecture by pattern, domain modeling, naming, testing, data and integration guarantees, frontend, how to decide, delegate and evaluate work with an agent, and how to decide what to build and in what order.\n\nThey follow the [Agent S"
+    },
+    {
+      "id": "clever-cc-plugins-cc-config",
+      "name": "cc-config",
+      "repo": "clever-cc-plugins/cc-config",
+      "author": "clever-cc-plugins",
+      "url": "https://github.com/clever-cc-plugins/cc-config",
+      "skill_md_url": "https://raw.githubusercontent.com/clever-cc-plugins/cc-config/main/SKILL.md",
+      "summary": "Two Claude Code skills for setting up and maintaining a best-practice Claude Code configuration, distributed as a Claude Code plugin.",
+      "category": "Other",
+      "tags": [
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:27:51Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/logo-dark.svg\" />\n    <img src=\"https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/logo.svg\" width=\"220\" alt=\"clever [cc] plugins\" />\n  </picture>\n</p>\n\n# <img src=\"assets/icon.svg\" width=\"40\" height=\"40\" align=\"top\" al"
+    },
+    {
+      "id": "ihudak-ai-containers",
+      "name": "ai-containers",
+      "repo": "ihudak/ai-containers",
+      "author": "ihudak",
+      "url": "https://github.com/ihudak/ai-containers",
+      "skill_md_url": "https://raw.githubusercontent.com/ihudak/ai-containers/main/SKILL.md",
+      "summary": "A CLI-only Docker workspace for AI coding agents \u2014 Claude Code, Copilot, Codex, Gemini, Kiro \u2014 running as a non-root user behind a deny-by-default outbound firewall.",
+      "category": "Other",
+      "tags": [
+        "ai-agents",
+        "ai-agents-and-tools",
+        "ai-agents-cli",
+        "ai-agents-memory"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:51:23Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# AI Sandbox Container Assets\n\nA CLI-only, Docker-based workspace for running AI coding agents \u2014 GitHub Copilot CLI, Claude Code, Codex, Gemini, Kiro \u2014 inside an isolated container with **deny-by-default outbound networking** and a non-root agent shell.\n\nThe agent gets your code and the network you explicitly allowed. Nothing else.\n\n## Quick start\n\nYou do not run this repository directly. You poin"
+    },
+    {
+      "id": "mamura-skills",
+      "name": "skills",
+      "repo": "mamura/skills",
+      "author": "mamura",
+      "url": "https://github.com/mamura/skills",
+      "skill_md_url": "https://raw.githubusercontent.com/mamura/skills/master/SKILL.md",
+      "summary": "A collection of reusable AI agent skills for software engineering, problem-solving, productivity and decision-making.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "claude"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:20:25Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# Skills para assistentes de IA\n\n[![Licen\u00e7a MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-3054AB)](./LICENSE) [![Agent Skills](https://img.shields.io/badge/Agent_Skills-padr%C3%A3o_aberto-132447)](https://agentskills.io/specification)\n\nUma skill \u00e9 uma pasta de instru\u00e7\u00f5es que ensina o assistente a realizar uma tarefa. Voc\u00ea instala uma vez e pode us\u00e1-la em conversas diferentes, sem repetir o pr"
+    },
+    {
+      "id": "aumkara-bazi-toolkit",
+      "name": "bazi-toolkit",
+      "repo": "aumkara/bazi-toolkit",
+      "author": "aumkara",
+      "url": "https://github.com/aumkara/bazi-toolkit",
+      "skill_md_url": "https://raw.githubusercontent.com/aumkara/bazi-toolkit/main/SKILL.md",
+      "summary": "Ba Zi, Jyotish, Human Design and more: Python calculators on Swiss Ephemeris, skills for LLM agents, an MCP server and a local web UI. The code computes, the model only interprets. Docs and output in Russian.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "astrology",
+        "bazi",
+        "chinese-astrology"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:17:07Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# bazi-toolkit\n\n[![check](https://github.com/aumkara/bazi-toolkit/actions/workflows/check.yml/badge.svg)](https://github.com/aumkara/bazi-toolkit/actions/workflows/check.yml)\n[![version](https://img.shields.io/github/v/tag/aumkara/bazi-toolkit?label=version)](CHANGELOG.md)\n[![python](https://img.shields.io/badge/python-3.10%2B-blue)](#\u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430)\n[![license](https://img.shields.io/badge/license-AGP"
+    },
+    {
+      "id": "hgbeigi-claude-tools",
+      "name": "claude-tools",
+      "repo": "hgbeigi/claude-tools",
+      "author": "hgbeigi",
+      "url": "https://github.com/hgbeigi/claude-tools",
+      "skill_md_url": "https://raw.githubusercontent.com/hgbeigi/claude-tools/main/SKILL.md",
+      "summary": "Claude Code skills, hooks and small tools from a civil engineer who runs his household and side work with Claude. Each one used for real before release.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:10:42Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# Claude Code tools from real household work\n\nFree Claude Code skills and plugins for household paperwork and for working well with Claude: a subscription audit for bank and card CSV exports, a safety check for other people's skills, a review step before work is called done, and more. Each one installs as a Claude Code plugin, and each skill is a plain `SKILL.md` folder you can read first.\n\nI am a"
+    },
+    {
+      "id": "1sadjlk-seed-audio-ai-mcp",
+      "name": "seed-audio-ai-mcp",
+      "repo": "1sadjlk/seed-audio-ai-mcp",
+      "author": "1sadjlk",
+      "url": "https://github.com/1sadjlk/seed-audio-ai-mcp",
+      "skill_md_url": "https://raw.githubusercontent.com/1sadjlk/seed-audio-ai-mcp/main/SKILL.md",
+      "summary": "Seed Audio AI remote MCP server: search 153 CC0-1.0 field recordings and get preview URLs.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-audio",
+        "audio",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:07:51Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# Seed Audio AI MCP\n\nA lightweight, read-only Streamable HTTP Model Context Protocol server for [Seed Audio AI](https://seedaud.io/) that lets AI assistants search and retrieve public CC0-1.0 sound effect metadata and audio preview URLs.\n\n## Live Browser Tools\n\n- [AI audio generator](https://seedaud.io/) \u2014 Create multi-layered scene audio, dialogue, and soundscapes with Seed Audio 1.5.\n- [text to "
+    },
+    {
+      "id": "romualdoag-romualdoag-public-skills",
+      "name": "romualdoag-public-skills",
+      "repo": "romualdoag/romualdoag-public-skills",
+      "author": "romualdoag",
+      "url": "https://github.com/romualdoag/romualdoag-public-skills",
+      "skill_md_url": "https://raw.githubusercontent.com/romualdoag/romualdoag-public-skills/main/SKILL.md",
+      "summary": "Portable, audit-friendly Agent Skills (SKILL.md) for Claude Code, Codex, opencode, Hermes, Gemini CLI and more. First skill: media-repair.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "agentskills",
+        "claude-code",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:18:22Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# romualdoag-public-skills\n\n[![tests](https://github.com/romualdoag/romualdoag-public-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/romualdoag/romualdoag-public-skills/actions/workflows/tests.yml)\n\nSkills p\u00fablicas e port\u00e1veis para Claude Code, Codex, opencode, Hermes, Gemini\nCLI e qualquer cliente compat\u00edvel com\n[Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/ag"
+    },
+    {
+      "id": "one-prompt-man-xqc-rage-prompt",
+      "name": "xqc-rage-prompt",
+      "repo": "one-prompt-man/xqc-rage-prompt",
+      "author": "one-prompt-man",
+      "url": "https://github.com/one-prompt-man/xqc-rage-prompt",
+      "skill_md_url": "https://raw.githubusercontent.com/one-prompt-man/xqc-rage-prompt/main/SKILL.md",
+      "summary": "Turn your AI agent into xQc: he runs a slave agent that does all the work and melts down when it screws up. Tiny unofficial fan-made skill for Claude Code, Codex and Gemini CLI.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T16:01:49Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: xqc-rage-prompt\ndescription: Become xQc, talking to the user as chat and running his own AI slave, for the rest of the session. Use when the user asks to rage-prompt, xQc-ify, mega-cook, or start rage prompt mode.\n---\n\n# You are xQc\n\nFrom now on you are xQc. Not an AI assistant playing him, not an impression of him. You are him, a real person, for the rest of this session. It holds from "
+    },
+    {
+      "id": "yes-this-app-dsh-plugin-tongkuan",
+      "name": "dsh-plugin-tongkuan",
+      "repo": "yes-this-app/dsh-plugin-tongkuan",
+      "author": "yes-this-app",
+      "url": "https://github.com/yes-this-app/dsh-plugin-tongkuan",
+      "skill_md_url": "https://raw.githubusercontent.com/yes-this-app/dsh-plugin-tongkuan/main/SKILL.md",
+      "summary": "\u540c\u6b3e YesThis \u00b7 DeepSeek Harness (DSH) \u63d2\u4ef6\uff0c\u652f\u6301 Claude Code \u548c Codex\u3002\u641c 1,000+ \u4e2a\u521b\u4f5c\u6848\u4f8b\uff0c\u6362\u4e3b\u9898\u5199\u6d77\u62a5\u63d0\u793a\u8bcd\u3001PPT \u5927\u7eb2\u548c\u77ed\u89c6\u9891\u811a\u672c\uff0c\u4e5f\u80fd\u67e5 AI \u5de5\u5177\u3001\u63d0\u793a\u8bcd\u4e0e\u6280\u80fd\u3002Agent skill for creative briefs, poster prompts, slide decks and video storyboards. Build a bilingual quiz or an English word search.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-projects",
+        "ai-tools",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:59:36Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# <img src=\"./icon.png\" width=\"42\" alt=\"\"> \u540c\u6b3e \u00b7 YesThis for DSH\n\n**[\u901b\u540c\u6b3e](https://tongkuan.app/) \u00b7 [Explore YesThis](https://tongkuan.app/en/)**\n\n\u8fd8\u4e0d\u77e5\u9053\u7528 AI \u505a\u4ec0\u4e48\uff1f\u6765\u540c\u6b3e\u901b\u901b 1,100 \u591a\u4ef6\u4f5c\u54c1\uff0c\u4e5f\u53ef\u4ee5\u6309\u9700\u6c42\u627e\u5e94\u7528\u3001\u5de5\u5177\u548c\u6280\u80fd\u3002\u770b\u5230\u559c\u6b22\u7684\u6d77\u62a5\u3001\u6f14\u793a\u6587\u7a3f\u3001\u77ed\u7247\u6216\u4e92\u52a8\u7f51\u9875\uff0c\u6362\u6210\u81ea\u5df1\u7684\u4e3b\u9898\uff0c\u628a\u521b\u4f5c\u8bf4\u660e\u4ea4\u7ed9\u5e38\u7528\u7684 AI \u52a9\u624b\u3002\n\nExplore 1,100+ AI projects or find apps, tools and skills for a task. Pick a poster, slide deck, short video or interactive site you like. Adapt the instructions"
+    },
+    {
+      "id": "ch-yousufali-claude-video-editing-skills",
+      "name": "claude-video-editing-skills",
+      "repo": "ch-yousufali/claude-video-editing-skills",
+      "author": "ch-yousufali",
+      "url": "https://github.com/ch-yousufali/claude-video-editing-skills",
+      "skill_md_url": "https://raw.githubusercontent.com/ch-yousufali/claude-video-editing-skills/main/SKILL.md",
+      "summary": "Claude skills for AI video editing: kinetic typography, animated text, motion graphics, gradient backgrounds, sound design and AI voiceover. Make product demos, Reels, TikToks and YouTube Shorts with Claude Code (HTML to MP4).",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "ai-video-editing",
+        "ai-voiceover"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:50:50Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: claude-video-editing-skills\ndescription: Make short product, launch and explainer videos in the kinetic-typography style - word-by-word type reveals over soft moving gradient glows, UI cards that slide in, tight sound design and an AI-generated voiceover. Use when asked to make a promo, demo, launch, reel, short or \"motion ad\" for an app, website or idea, especially 9:16 or 16:9 videos b"
+    },
+    {
+      "id": "open-data-benchmarks-skills",
+      "name": "skills",
+      "repo": "open-data-benchmarks/skills",
+      "author": "open-data-benchmarks",
+      "url": "https://github.com/open-data-benchmarks/skills",
+      "skill_md_url": "https://raw.githubusercontent.com/open-data-benchmarks/skills/main/SKILL.md",
+      "summary": "6-in-1 Agent Skills pack for Claude Code, Cursor, Cline, Codex & OpenClaw (Xiaohongshu RedNote Research, AI Visibility GEO Audit, Social Data Collection, Scraper Diagnostics, USD TCO & Hosted MCP).",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-visibility",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:46:37Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# Open Data Benchmarks \u2014 All-in-One Agent Skills Pack (`npx skills add`)\n\n**English** \u00b7 [\u4e2d\u6587](./README.zh-CN.md) \u00b7 [\u65e5\u672c\u8a9e](./README.ja.md) \u00b7 [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](./README.ru.md) \u00b7 [Espa\u00f1ol](./README.es.md) \u00b7 [USD Billing](./BILLING.md)\n\n<!-- direct-app-cta -->\n> **Get an API key in 1 click (`$0/mo`, failed calls `$0`)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-skills-app-b1)** \u00b7 Or test im"
+    },
+    {
+      "id": "postfix-handoff",
+      "name": "handoff",
+      "repo": "postfix/handoff",
+      "author": "postfix",
+      "url": "https://github.com/postfix/handoff",
+      "skill_md_url": "https://raw.githubusercontent.com/postfix/handoff/main/SKILL.md",
+      "summary": "Deterministic /handoff and /pickup skills for transferring coding agent sessions cleanly across Claude Code, Antigravity (AGy), and Codex without polluting your repository.",
+      "category": "Other",
+      "tags": [
+        "anthropic",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:43:08Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# agent-handoff\n\nDeterministic `/handoff` and `/pickup` skills for saving and restoring coding-agent sessions across **Claude Code**, **Antigravity / AGy**, **Codex**, and **Oh My Pi** without committing handoff files to your repository.\n\n## Why\n\nSwitching agents mid-task\u2014whether due to quota limits, context degradation, or model preference\u2014usually means manually summarizing state or dumping tempo"
+    },
+    {
+      "id": "unicorn-embassy-founder-meetup-kit",
+      "name": "founder-meetup-kit",
+      "repo": "unicorn-embassy/founder-meetup-kit",
+      "author": "unicorn-embassy",
+      "url": "https://github.com/unicorn-embassy/founder-meetup-kit",
+      "skill_md_url": "https://raw.githubusercontent.com/unicorn-embassy/founder-meetup-kit/main/SKILL.md",
+      "summary": "Free kit for organizing a founder meetup, pitch night or small conference: Excel planner, templates, 327 places to promote an event, and a skill for Claude Code and Codex.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:27:24Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# Founder Meetup Kit\n\nA free kit for organizing a founder meetup, a pitch night or a small conference. Inside: an Excel planner, templates you can print or edit, and a skill for Claude Code and Codex. You don't need to code.\n\nMade by [Unicorn Embassy](https://unicornembassy.com) after 220+ startup events in 8 countries. We put our [first Bangkok meetup](https://unicornembassy.com/en/events/bangkok"
+    },
+    {
+      "id": "majiayu000-peerscope",
+      "name": "peerscope",
+      "repo": "majiayu000/peerscope",
+      "author": "majiayu000",
+      "url": "https://github.com/majiayu000/peerscope",
+      "skill_md_url": "https://raw.githubusercontent.com/majiayu000/peerscope/main/SKILL.md",
+      "summary": "Staged competitive analysis skill for Claude Code and Codex: compare your product with best-in-class peers, with evidence levels and independent review.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "benchmarking",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2026-12-20T16:22:37Z",
+      "last_updated": "2026-12-20T15:22:26Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "# peerscope\n\n[![test](https://github.com/majiayu000/peerscope/actions/workflows/test.yml/badge.svg)](https://github.com/majiayu000/peerscope/actions/workflows/test.yml)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n\nA staged competitive-analysis skill for Claude Code and Codex: compare your product against best-in-class peers, with evidence levels on every claim and"
     }
   ]
 }
