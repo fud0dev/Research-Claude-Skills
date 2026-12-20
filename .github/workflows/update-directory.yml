@@ -30,12 +30,9 @@ jobs:
           AI_MODEL: ${{ vars.AI_MODEL || 'llama-3.3-70b-versatile' }}
         run: python scripts/update_skills.py
 
-      - name: Regenerate README
-        run: python scripts/generate_readme.py
-
       - name: Commit and push updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/skills.json README.md
+          git add data/skills.json
           git diff --staged --quiet || (git commit -m "chore: sync claude skills directory" && git push)
