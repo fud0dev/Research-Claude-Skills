@@ -349,40 +349,6 @@ const FALLBACK_DATA = {
       last_updated: "2026-12-19T12:00:00Z",
       status: "active",
       preview_snippet: "---\nname: pdf\ndescription: Comprehensive PDF manipulation toolkit.\n---\n# PDF Skill\nUse pypdf or pdfplumber to inspect and extract structured content..."
-    },
-    {
-      id: "community-osint-recon",
-      name: "Domain & OSINT Recon",
-      repo: "example-user/claude-osint-skill",
-      author: "example-user",
-      url: "https://github.com/example-user/claude-osint-skill",
-      skill_md_url: "https://raw.githubusercontent.com/example-user/claude-osint-skill/main/SKILL.md",
-      summary: "Structured passive reconnaissance workflow for domains, DNS records, WHOIS metadata, and public certificate transparency logs.",
-      category: "Security & OSINT",
-      tags: ["osint", "dns", "recon", "cybersecurity"],
-      requirements: ["CLI"],
-      stars: 420,
-      first_seen: "2026-12-18T10:00:00Z",
-      last_updated: "2026-12-19T08:30:00Z",
-      status: "active",
-      preview_snippet: "---\nname: osint-recon\ndescription: Passive domain and infrastructure intelligence gathering.\n---\n# OSINT Recon\n1. Query crt.sh for subdomains\n2. Inspect DNS TXT/MX records..."
-    },
-    {
-      id: "community-deep-research",
-      name: "Deep Literature Synthesizer",
-      repo: "example-lab/claude-research-synthesizer",
-      author: "example-lab",
-      url: "https://github.com/example-lab/claude-research-synthesizer",
-      skill_md_url: "https://raw.githubusercontent.com/example-lab/claude-research-synthesizer/main/SKILL.md",
-      summary: "Multi-step academic and web research workflow that cross-checks citations, extracts claims, and outputs structured Markdown briefs.",
-      category: "Research",
-      tags: ["research", "citations", "synthesis", "academic"],
-      requirements: ["MCP"],
-      stars: 890,
-      first_seen: "2026-12-10T00:00:00Z",
-      last_updated: "2026-12-15T14:20:00Z",
-      status: "active",
-      preview_snippet: "---\nname: deep-research\ndescription: Systematic literature review and claim verification.\n---\n# Deep Literature Synthesizer\nAlways verify primary sources before summarizing..."
     }
   ]
 };

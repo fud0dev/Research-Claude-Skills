@@ -676,10 +676,6 @@ select:focus {
   margin: 0;
   font-size: 0.87rem;
   color: var(--text-secondary);
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 .card-meta {
