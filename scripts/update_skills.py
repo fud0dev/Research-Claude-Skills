@@ -3,6 +3,7 @@
 
 import json
 import os
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -15,11 +16,16 @@ AI_API_KEY = os.getenv("AI_API_KEY") or GITHUB_TOKEN
 AI_BASE_URL = os.getenv("AI_BASE_URL", "https://api.groq.com/openai/v1").rstrip("/")
 AI_MODEL = os.getenv("AI_MODEL", "llama-3.3-70b-versatile")
 MAX_FAILED_CHECKS = 2
+MAX_NEW_PER_RUN = 30
 
 SEARCH_QUERIES = [
     "topic:claude-skills",
     "topic:claude-code-skills",
-    "filename:SKILL.md claude",
+    "topic:claude-code",
+    "topic:agent-skills",
+    "topic:anthropic-skills",
+    '"claude skill" in:name,description stars:>2',
+    '"SKILL.md" claude in:readme stars:>2',
 ]
 
 CATEGORIES = [
@@ -133,38 +139,93 @@ def classify_with_ai(repo_name: str, description: str, skill_text: str) -> dict 
         return None
 
 
-def discover_repos() -> list[dict]:
-    seen = {}
+def discover_candidates() -> list[dict]:
+    """Discover skill candidates from GitHub repository search and SKILL.md code search."""
+    candidates = {}
+
+    # 1. Repository search across Claude/Agent skill topics & keywords
     for query in SEARCH_QUERIES:
         encoded = urllib.parse.quote(query)
-        url = f"https://api.github.com/search/repositories?q={encoded}&sort=updated&per_page=20"
+        url = f"https://api.github.com/search/repositories?q={encoded}&sort=updated&per_page=30"
         data, _ = http_get_json(url, github_headers())
         if not data or "items" not in data:
             continue
         for item in data["items"]:
-            seen[item["full_name"]] = item
-    return list(seen.values())
+            full_name = item["full_name"]
+            branch = item.get("default_branch", "main")
+            skill_url = f"https://raw.githubusercontent.com/{full_name}/{branch}/SKILL.md"
+            candidates[skill_url] = {
+                "repo": full_name,
+                "author": item["owner"]["login"],
+                "html_url": item["html_url"],
+                "skill_md_url": skill_url,
+                "fallback_readme_url": f"https://raw.githubusercontent.com/{full_name}/{branch}/README.md",
+                "default_name": item["name"],
+                "description": item.get("description") or "",
+                "topics": item.get("topics", []),
+                "stars": item.get("stargazers_count", 0),
+                "pushed_at": item.get("pushed_at"),
+                "archived": bool(item.get("archived")),
+            }
+
+    # 2. Code search for SKILL.md files (captures monorepos & nested skills; requires GITHUB_TOKEN)
+    if GITHUB_TOKEN:
+        code_url = "https://api.github.com/search/code?q=filename:SKILL.md&per_page=50"
+        code_data, _ = http_get_json(code_url, github_headers())
+        if code_data and "items" in code_data:
+            for item in code_data["items"]:
+                repo_info = item.get("repository", {})
+                full_name = repo_info.get("full_name")
+                path = item.get("path", "SKILL.md")
+                if not full_name:
+                    continue
+                branch = repo_info.get("default_branch", "main")
+                skill_url = f"https://raw.githubusercontent.com/{full_name}/{branch}/{path}"
+                folder_url = item.get("html_url", repo_info.get("html_url", ""))
+                parent_dir = Path(path).parent.name
+                default_name = parent_dir if parent_dir and parent_dir != "." else repo_info.get("name", full_name)
+                candidates[skill_url] = {
+                    "repo": full_name,
+                    "author": repo_info.get("owner", {}).get("login", full_name.split("/")[0]),
+                    "html_url": folder_url,
+                    "skill_md_url": skill_url,
+                    "fallback_readme_url": None,
+                    "default_name": default_name,
+                    "description": repo_info.get("description") or "",
+                    "topics": [],
+                    "stars": repo_info.get("stargazers_count", 0),
+                    "pushed_at": None,
+                    "archived": bool(repo_info.get("archived")),
+                }
+
+    return list(candidates.values())
 
 
 def main() -> None:
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     existing_data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-    by_repo = {s["repo"]: s for s in existing_data.get("skills", [])}
+    by_key = {(s.get("skill_md_url") or s["repo"]): s for s in existing_data.get("skills", [])}
+    repo_cache: dict[str, tuple[dict | None, int | None]] = {}
+
+    def get_repo_cached(repo_name: str) -> tuple[dict | None, int | None]:
+        if repo_name not in repo_cache:
+            repo_cache[repo_name] = http_get_json(
+                f"https://api.github.com/repos/{repo_name}", github_headers()
+            )
+        return repo_cache[repo_name]
 
     # 1. Refresh & prune existing entries
     pruned_count = 0
-    for repo in list(by_repo.keys()):
-        entry = by_repo[repo]
-        info, status_code = http_get_json(
-            f"https://api.github.com/repos/{repo}", github_headers()
-        )
+    for key in list(by_key.keys()):
+        entry = by_key[key]
+        repo = entry["repo"]
+        info, status_code = get_repo_cached(repo)
 
-        # Repo deleted/renamed (404/410) -> increment failure counter
         if status_code in (404, 410):
             entry["failed_checks"] = entry.get("failed_checks", 0) + 1
             if entry["failed_checks"] >= MAX_FAILED_CHECKS:
                 print(f"Pruning dead repo ({status_code}): {repo}")
-                del by_repo[repo]
+                del by_key[key]
                 pruned_count += 1
             continue
 
@@ -173,7 +234,6 @@ def main() -> None:
             entry["last_updated"] = info.get("pushed_at", entry.get("last_updated", now_iso))
             entry["status"] = "archived" if info.get("archived") else "active"
 
-            # Verify SKILL.md URL still exists
             skill_url = entry.get("skill_md_url")
             if skill_url:
                 ok, md_code = url_is_reachable(skill_url)
@@ -182,58 +242,73 @@ def main() -> None:
                 elif md_code in (404, 410):
                     entry["failed_checks"] = entry.get("failed_checks", 0) + 1
                     if entry["failed_checks"] >= MAX_FAILED_CHECKS:
-                        print(f"Pruning skill with missing SKILL.md ({md_code}): {repo}")
-                        del by_repo[repo]
+                        print(f"Pruning skill with missing SKILL.md ({md_code}): {skill_url}")
+                        del by_key[key]
                         pruned_count += 1
 
-    # 2. Discover new candidates
-    for item in discover_repos():
-        full_name = item["full_name"]
-        if full_name in by_repo:
+    # 2. Discover new candidates (capped per run to respect Groq/GitHub rate limits)
+    added_count = 0
+    for cand in discover_candidates():
+        if added_count >= MAX_NEW_PER_RUN:
+            break
+
+        skill_url = cand["skill_md_url"]
+        if skill_url in by_key:
             continue
 
-        default_branch = item.get("default_branch", "main")
-        raw_skill_url = f"https://raw.githubusercontent.com/{full_name}/{default_branch}/SKILL.md"
-        skill_text = http_get_text(raw_skill_url)
+        skill_text = http_get_text(skill_url)
+        if not skill_text and cand.get("fallback_readme_url"):
+            skill_text = http_get_text(cand["fallback_readme_url"]) or ""
         if not skill_text:
-            raw_readme_url = f"https://raw.githubusercontent.com/{full_name}/{default_branch}/README.md"
-            skill_text = http_get_text(raw_readme_url) or ""
+            continue
 
-        ai_meta = classify_with_ai(full_name, item.get("description") or "", skill_text)
+        # Enrich stars/pushed_at if discovered via code search
+        if not cand.get("pushed_at"):
+            info, _ = get_repo_cached(cand["repo"])
+            if info:
+                cand["stars"] = info.get("stargazers_count", cand["stars"])
+                cand["pushed_at"] = info.get("pushed_at")
+                cand["archived"] = bool(info.get("archived"))
+
+        ai_meta = classify_with_ai(cand["repo"], cand["description"], skill_text)
+        time.sleep(1.5)  # Gentle pacing for Groq free tier
         if ai_meta and not ai_meta.get("is_valid_skill", True):
             continue
 
-        by_repo[full_name] = {
-            "id": full_name.replace("/", "-").lower(),
-            "name": (ai_meta or {}).get("name") or item["name"],
-            "repo": full_name,
-            "author": item["owner"]["login"],
-            "url": item["html_url"],
-            "skill_md_url": raw_skill_url,
-            "summary": (ai_meta or {}).get("summary") or (item.get("description") or "Claude Skill repository."),
+        slug = urllib.parse.urlparse(skill_url).path.strip("/").replace("/", "-").lower()
+        by_key[skill_url] = {
+            "id": slug[:80],
+            "name": (ai_meta or {}).get("name") or cand["default_name"],
+            "repo": cand["repo"],
+            "author": cand["author"],
+            "url": cand["html_url"],
+            "skill_md_url": skill_url,
+            "summary": (ai_meta or {}).get("summary") or (cand["description"] or "Claude Skill repository."),
             "category": (ai_meta or {}).get("category") or "Other",
-            "tags": (ai_meta or {}).get("tags") or item.get("topics", [])[:4],
+            "tags": (ai_meta or {}).get("tags") or cand["topics"][:4],
             "requirements": (ai_meta or {}).get("requirements") or ["None"],
-            "stars": item.get("stargazers_count", 0),
+            "stars": cand["stars"],
             "first_seen": now_iso,
-            "last_updated": item.get("pushed_at", now_iso),
-            "status": "archived" if item.get("archived") else "active",
+            "last_updated": cand["pushed_at"] or now_iso,
+            "status": "archived" if cand["archived"] else "active",
             "failed_checks": 0,
-            "preview_snippet": skill_text[:400] if skill_text else "",
+            "preview_snippet": skill_text[:400],
         }
+        added_count += 1
 
-    skills_list = sorted(by_repo.values(), key=lambda x: x.get("stars", 0), reverse=True)
+    skills_list = sorted(by_key.values(), key=lambda x: x.get("stars", 0), reverse=True)
     output = {
         "metadata": {
             "last_updated": now_iso,
             "total_skills": len(skills_list),
+            "last_added_count": added_count,
             "last_pruned_count": pruned_count,
             "update_interval_days": 3,
         },
         "skills": skills_list,
     }
     DATA_PATH.write_text(json.dumps(output, indent=2) + "\n", encoding="utf-8")
-    print(f"Updated {len(skills_list)} skills (pruned {pruned_count}) at {now_iso}")
+    print(f"Updated {len(skills_list)} skills (+{added_count} added, -{pruned_count} pruned) at {now_iso}")
 
 
 if __name__ == "__main__":
