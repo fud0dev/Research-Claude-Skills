@@ -222,11 +222,9 @@ def main() -> None:
         info, status_code = get_repo_cached(repo)
 
         if status_code in (404, 410):
-            entry["failed_checks"] = entry.get("failed_checks", 0) + 1
-            if entry["failed_checks"] >= MAX_FAILED_CHECKS:
-                print(f"Pruning dead repo ({status_code}): {repo}")
-                del by_key[key]
-                pruned_count += 1
+            print(f"Pruning dead repo ({status_code}): {repo}")
+            del by_key[key]
+            pruned_count += 1
             continue
 
         if info:
@@ -240,9 +238,13 @@ def main() -> None:
                 if ok:
                     entry["failed_checks"] = 0
                 elif md_code in (404, 410):
+                    print(f"Pruning skill with missing SKILL.md ({md_code}): {skill_url}")
+                    del by_key[key]
+                    pruned_count += 1
+                else:
                     entry["failed_checks"] = entry.get("failed_checks", 0) + 1
                     if entry["failed_checks"] >= MAX_FAILED_CHECKS:
-                        print(f"Pruning skill with missing SKILL.md ({md_code}): {skill_url}")
+                        print(f"Pruning unreachable skill: {skill_url}")
                         del by_key[key]
                         pruned_count += 1
 
@@ -257,9 +259,8 @@ def main() -> None:
             continue
 
         skill_text = http_get_text(skill_url)
-        if not skill_text and cand.get("fallback_readme_url"):
-            skill_text = http_get_text(cand["fallback_readme_url"]) or ""
-        if not skill_text:
+        if not skill_text or len(skill_text.strip()) < 30:
+            # Skip repos that don't actually have a reachable SKILL.md file
             continue
 
         # Enrich stars/pushed_at if discovered via code search
