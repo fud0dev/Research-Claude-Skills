@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Claude Skills — AI-Curated Directory</title>
+  <meta name="description" content="AI-curated directory of Claude Skills on GitHub, automatically updated every 3 days." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+          </svg>
+        </div>
+        <span class="brand-name">Research Claude Skills</span>
+      </a>
+
+      <div class="topbar-actions">
+        <div class="sync-pill">
+          <span class="pulse-dot"></span>
+          <span id="lastUpdated">Synced: —</span>
+        </div>
+
+        <button id="themeToggle" class="icon-btn" title="Toggle light/dark theme" aria-label="Toggle theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+
+        <a
+          href="https://github.com"
+          id="repoLink"
+          class="btn-github"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">AI-Curated Ecosystem Index · Auto-Updated Every 3 Days</div>
+      <h1 class="hero-title">Discover production-ready <span class="gradient-text">Claude Skills</span></h1>
+      <p class="hero-desc">
+        A living directory of vetted <code>SKILL.md</code> workflows, OSINT toolkits, and agent capabilities across GitHub.
+      </p>
+
+      <div class="command-search">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search skills, repositories, tags, or authors..."
+          aria-label="Search skills"
+        />
+        <kbd class="kbd-shortcut">/</kbd>
+      </div>
+    </div>
+  </section>
+
+  <main class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-header">
+          <h2>Filters</h2>
+          <button id="resetFilters" class="link-btn">Reset all</button>
+        </div>
+
+        <label class="toggle-row">
+          <input type="checkbox" id="onlyNewToggle" />
+          <span class="toggle-label">Only New <span class="badge badge-new">New</span></span>
+        </label>
+
+        <label class="toggle-row">
+          <input type="checkbox" id="hideArchivedToggle" checked />
+          <span class="toggle-label">Hide Archived</span>
+        </label>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Categories</h3>
+        <div id="categoryList" class="filter-list"></div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Requirements</h3>
+        <div id="requirementList" class="chip-group"></div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Popular Tags</h3>
+        <div id="tagList" class="chip-group"></div>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="toolbar">
+        <div class="stats">
+          <span id="resultCount" class="result-count">Loading skills...</span>
+        </div>
+
+        <div class="sort-wrap">
+          <button id="mobileFilterBtn" class="btn-secondary mobile-only">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+            <span>Filters</span>
+          </button>
+          <label for="sortSelect" class="sr-only">Sort by</label>
+          <select id="sortSelect">
+            <option value="stars">Sort: Most Stars</option>
+            <option value="newest">Sort: Newest Added</option>
+            <option value="updated">Sort: Recently Updated</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="skillsGrid" class="skills-grid"></div>
+
+      <div id="loadMoreWrap" class="load-more-wrap hidden">
+        <button id="loadMoreBtn" class="btn-secondary">Load more skills</button>
+      </div>
+      <div id="loadMoreSentinel" aria-hidden="true"></div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M8 11h6"/>
+          </svg>
+        </div>
+        <h3>No matching skills found</h3>
+        <p>Try adjusting your search query or clearing active filters.</p>
+        <button id="emptyResetBtn" class="btn-secondary">Clear all filters</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Built by <a href="https://github.com/fud0dev" target="_blank" rel="noopener noreferrer">fud0dev</a></span>
+      <span class="footer-sep">·</span>
+      <span>Auto-curated every 3 days</span>
+    </div>
+  </footer>
+
+  <div id="previewModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-file-pill">SKILL.md</div>
+          <div>
+            <h2 id="modalTitle">Skill Preview</h2>
+            <p id="modalRepo" class="modal-sub"></p>
+          </div>
+        </div>
+        <button id="closeModal" class="icon-btn" aria-label="Close modal">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre id="modalContent"><code>Loading SKILL.md...</code></pre>
+      </div>
+      <div class="modal-footer">
+        <button id="modalCopyBtn" class="btn-secondary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+          <span>Copy SKILL.md URL</span>
+        </button>
+        <a id="modalGithubBtn" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+          <span>Open on GitHub</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden">Copied to clipboard</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
