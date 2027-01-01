@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T05:48:13Z",
-    "total_skills": 106,
-    "last_added_count": 14,
-    "last_pruned_count": 1,
+    "last_updated": "2027-01-01T06:08:50Z",
+    "total_skills": 125,
+    "last_added_count": 19,
+    "last_pruned_count": 0,
     "update_interval_days": 3
   },
   "skills": [
@@ -25,7 +25,7 @@
       "requirements": [
         "Python"
       ],
-      "stars": 213844,
+      "stars": 214095,
       "first_seen": "2026-12-19T00:00:00Z",
       "last_updated": "2026-12-22T19:50:01Z",
       "status": "active",
@@ -50,7 +50,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 30042,
+      "stars": 30182,
       "first_seen": "2026-12-20T16:33:09Z",
       "last_updated": "2026-12-29T12:47:54Z",
       "status": "active",
@@ -75,7 +75,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 4939,
+      "stars": 4950,
       "first_seen": "2026-12-20T16:33:09Z",
       "last_updated": "2026-12-29T18:05:42Z",
       "status": "active",
@@ -95,7 +95,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 2389,
+      "stars": 2397,
       "first_seen": "2026-12-22T06:12:16Z",
       "last_updated": "2026-08-28T01:58:49Z",
       "status": "active",
@@ -120,9 +120,9 @@
       "requirements": [
         "None"
       ],
-      "stars": 2297,
+      "stars": 2296,
       "first_seen": "2026-12-20T16:33:09Z",
-      "last_updated": "2026-12-24T02:01:09Z",
+      "last_updated": "2027-01-01T03:21:42Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: agent-master-skills\ndescription: \"A curated collection of 3244+ best agent skills \u2014 AI tools, productivity, marketing, frontend, mobile, backend, DevOps and more. Harness-agnostic, refreshed daily by MyClaw.ai \u2014 Powered by MyClaw.ai\"\nmetadata:\n  openclaw: {}\n---\n\n# Agent Master Skills\n\nA curated, daily-updated collection of **3244+ best skills** for any agent harness \u2014 OpenClaw, Claude C"
@@ -140,7 +140,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 1366,
+      "stars": 1367,
       "first_seen": "2026-12-20T16:33:09Z",
       "last_updated": "2026-12-29T03:18:31Z",
       "status": "active",
@@ -160,7 +160,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 845,
+      "stars": 844,
       "first_seen": "2026-12-22T06:12:16Z",
       "last_updated": "2026-11-06T03:31:35Z",
       "status": "active",
@@ -265,7 +265,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 308,
+      "stars": 310,
       "first_seen": "2026-12-20T16:33:09Z",
       "last_updated": "2026-12-28T08:26:51Z",
       "status": "active",
@@ -313,6 +313,31 @@
       "preview_snippet": "---\nname: total-recall\ndescription: \"The only memory skill that watches on its own. No database. No vectors. No manual saves. Just an LLM observer that compresses your conversations into prioritised notes, consolidates when they grow, and recovers anything missed. Five layers of redundancy, zero maintenance. ~$0.00/month (using free-tier models). While other memory skills ask you to remember to re"
     },
     {
+      "id": "morrowmake-fitq-main-skill.md",
+      "name": "fitq",
+      "repo": "Morrowmake/fitq",
+      "author": "Morrowmake",
+      "url": "https://github.com/Morrowmake/fitq",
+      "skill_md_url": "https://raw.githubusercontent.com/Morrowmake/fitq/main/SKILL.md",
+      "summary": "FITQ 2.0: Open, engine-agnostic trellis weight format (sharded safetensors, 0.5\u20138 bpw, direct INT8) & CUDA/ROCm/Metal quantizer with sensitivity allocation, personalization, and +0 B healing.",
+      "category": "Other",
+      "tags": [
+        "apple-silicon",
+        "cuda",
+        "fitq",
+        "inference"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 258,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:08:41Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: fitq\ndescription: Guide users\u2014technical or non-technical\u2014through planning, converting, optionally personalizing or healing, actively monitoring, verifying, and evaluating FITQ 2.0 quantized checkpoints across NVIDIA CUDA, AMD ROCm, and Apple Silicon Macs. Use when a user wants to quantize a Hugging Face LLM, VLM, or MoE model to FITQ 2.0, choose sizes for their hardware or for public sha"
+    },
+    {
       "id": "vivixiao980-xhs-cover-skill-main-skill.md",
       "name": "xhs-cover-skill",
       "repo": "Vivixiao980/xhs-cover-skill",
@@ -352,7 +377,7 @@
       ],
       "stars": 208,
       "first_seen": "2026-12-25T05:27:02Z",
-      "last_updated": "2026-12-24T23:09:58Z",
+      "last_updated": "2026-12-31T17:11:13Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: commercial-legal-pl\ndescription: Skill do analizy i tworzenia um\u00f3w wed\u0142ug polskiego prawa, ze szczeg\u00f3lnym uwzgl\u0119dnieniem um\u00f3w B2B, IP i IT (body leasing, NDA, wdro\u017cenia, SaaS, przeniesienie praw autorskich, ugody). Powsta\u0142 w Kancelarii Radc\u00f3w Prawnych \u017burawska Piotrowski i Wsp\u00f3lnicy (ktzr.pl). U\u017cywaj zawsze gdy u\u017cytkownik prosi o przeanalizowanie polskiej umowy, audyt ryzyk umownych, wyg"
@@ -375,7 +400,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 93,
+      "stars": 95,
       "first_seen": "2026-12-25T05:27:02Z",
       "last_updated": "2026-12-30T08:46:45Z",
       "status": "active",
@@ -402,7 +427,7 @@
       ],
       "stars": 82,
       "first_seen": "2026-12-20T16:33:09Z",
-      "last_updated": "2026-12-30T21:25:49Z",
+      "last_updated": "2026-12-31T23:07:16Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: is-agent-ready\ndescription: Audit, implement and verify agent-friendly websites. Use for technical SEO, answer engine optimization (AEO), generative engine optimization (GEO), Markdown negotiation, search for agents, llms.txt, public MCP and WebMCP tools, commerce discovery, Polar and UCP, Poppy personal agent discovery, A2A agents and Agent Cards, agent sign-up with auth.md and OAuth, D"
@@ -425,7 +450,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 66,
+      "stars": 67,
       "first_seen": "2026-12-22T06:12:16Z",
       "last_updated": "2026-12-28T08:43:16Z",
       "status": "active",
@@ -490,7 +515,7 @@
       "requirements": [
         "None"
       ],
-      "stars": 53,
+      "stars": 52,
       "first_seen": "2026-12-25T05:27:02Z",
       "last_updated": "2026-12-29T08:14:32Z",
       "status": "active",
@@ -557,7 +582,7 @@
       ],
       "stars": 30,
       "first_seen": "2026-12-22T06:12:16Z",
-      "last_updated": "2026-12-31T05:40:07Z",
+      "last_updated": "2027-01-01T00:44:04Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: stop-slop-zh\ndescription: \u521b\u5efa\u3001\u590d\u7528\u6216\u66f4\u65b0\u672c\u673a\u4e2a\u4eba\u5199\u4f5c\u6a21\u5f0f\uff0c\u5b66\u4e60\u6216\u589e\u91cf\u66f4\u65b0\u4e2a\u4eba\u804a\u5929\u53e3\u543b\u3001\u5224\u65ad\u662f\u5426\u9700\u8981\u56de\u590d\u3001\u6309\u672c\u4eba\u4e60\u60ef\u56de\u590d\u6d88\u606f\uff0c\u6216\u5199\u3001\u8d77\u8349\u3001\u751f\u6210\u3001\u6da6\u8272\u4efb\u4f55\u9762\u5411\u4eba\u8bfb\u7684\u4e2d\u6587\u65f6\uff0c\u90fd\u8981\u7528\u672c Skill\u2014\u2014\u516c\u4f17\u53f7\u3001\u535a\u5ba2\u3001\u77e5\u4e4e\u3001\u5c0f\u7ea2\u4e66\u3001\u6280\u672f\u6587\u6863\u3001\u6280\u672f\u65b9\u6848\u3001\u8bbe\u8ba1\u6587\u6863\u3001README\u3001\u516c\u6587\u3001\u5b66\u672f\u6458\u8981\u3001\u4ea7\u54c1\u6587\u6848\u3001\u590d\u76d8\u3001\u63d0\u6848\u3001\u65b0\u95fb\u7a3f\u3001\u90ae\u4ef6\u3001\u5bf9\u5916\u901a\u77e5\uff0c\u4ee5\u53ca\u56de\u522b\u4eba\u7684\u8bc4\u8bba / IM / PR \u610f\u89c1\u3002\u65e0\u8bba\u662f\u4ece\u96f6\u5199\u65b0\u7a3f\uff0c\u8fd8\u662f\u6539\u7a3f\u3001\u5ba1\u7a3f\uff0c\u5305\u62ec Lark \u77ed\u6d88\u606f\u548c\u8de8\u4f1a\u8bdd\u4ea4\u63a5\uff0c\u5199\u5b8c\u3001\u5b9a\u7a3f\u3001\u4ea4\u4ed8\u3001\u53d1\u5e03\u524d\u90fd\u5fc5\u987b\u8c03\u7528\u5b83\u8fc7\u4e00\u904d\uff1a\u5b83\u8bc6\u522b\u5e76\u6d88\u9664\u4e2d\u6587 AI \u5199\u4f5c\u7684\u5178\u578b\u75d5\u8ff9\u2014\u2014\u5957\u8bdd\u3001\u6392\u6bd4\u4e09\u4ef6\u5957\u3001\u540d\u8bcd\u5316\u3001\u62bd\u8c61\u4e3b\u8bed\u3001\u91d1\u53e5\u6536\u5c3e\u3001\u603b\u5206\u603b\u516b\u80a1\u3001\u6807\u70b9\u6307\u7eb9\u3001\u6807\u9898\u5957\u8def\u3001\u8bc4\u7ea7\u60ac\u5ff5\u5f00\u5934\u3001\u8f6c\u8ff0\u8154\u3001\u63d0\u793a\u8bed\u5192\u53f7\u3001\u7ffb\u8bd1\u8154\u3001\u76f8\u90bb\u53e5\u540c\u6784\u3001\u540c\u4e49\u8bcd\u8f6e\u6362\u2014\u2014\u8ba9\u6587\u672c\u8bfb\u8d77\u6765\u50cf\u6709\u4eba\u5728\u8bf4\u8bdd\uff0c\u800c\u4e0d\u662f AI \u5728\u751f\u6210\u3002\u6280\u672f\u4e0e\u5bf9\u5916\u6587\u6863\u53e6\u6709\u4e13\u9879\uff08\u7b2c\u4e09\u8282\uff1a"
@@ -600,9 +625,9 @@
       "requirements": [
         "None"
       ],
-      "stars": 26,
+      "stars": 28,
       "first_seen": "2026-12-20T16:33:09Z",
-      "last_updated": "2026-12-30T22:07:44Z",
+      "last_updated": "2026-12-31T22:07:52Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: china-laws\ndescription: >-\n  \u5f53\u9700\u8981\u67e5\u627e\u4e2d\u56fd\u6cd5\u5f8b\u6cd5\u89c4\u539f\u6587\u3001\u6309\u6761\u6587\u68c0\u7d22\u6216\u5224\u65ad\u6cd5\u89c4\u662f\u5426\u73b0\u884c\u6709\u6548\u65f6\u4f7f\u7528\u3002\n---\n\n# china-laws \u2014 \u4e2d\u56fd\u6cd5\u5f8b\u6cd5\u89c4\u539f\u6587\u5e93\n\n## \u5feb\u901f\u4e0a\u624b\n\n- \u672c\u5730\u4e3b\u68c0\u51fa\uff1a`/home/longxia/dev/agent/luxsynthesis/china-laws`\uff08\u5206\u652f `main`\uff09\uff0c\u76f4\u63a5\u53ea\u8bfb\u4f7f\u7528\u3002\u4e0b\u6587\u67e5\u8be2\u914d\u65b9\u90fd\u4ece\u8be5\u76ee\u5f55\u6267\u884c\uff0c\u6bcf\u4e2a\u914d\u65b9\u4ee3\u7801\u5757\u5df2\u5e26 `cd`\u3002\n- \u627e\u67d0\u90e8\u6cd5\u5f8b\uff1a\u6309\u540d\u79f0 `find markdown -type f -name '*\u5173\u952e\u8bcd*.md'`\u3002\n- \u5f15\u67d0\u6761\u539f\u6587\uff1a\u5728\u76ee\u6807\u6587\u4ef6\u4e0a `grep -nP '^\\s*\u7b2cX\u6761'`\uff08X \u7528\u4e2d\u6587\u6570\u5b57\uff0c\u5982 `\u7b2c\u4e94\u767e\u4e03\u5341\u4e03\u6761`\uff09\u3002\n- \u5224\u65ad\u662f\u5426\u73b0\u884c\u6709\u6548\uff1a\u8bfb frontmatter \u7684 `status`\uff1b\u53ea\u6709 `\u6709\u6548` \u662f\u73b0\u884c\u6587\u672c\uff0c`\u5df2\u4fee\u6539` / `\u5df2\u5e9f\u6b62` / `\u5c1a"
@@ -648,6 +673,51 @@
       "preview_snippet": "---\nname: mm-sketch-broll\ndescription: \u7ed9 16:9 \u6a2a\u5c4f\u53ca 3:4 / 9:16 \u7ad6\u5c4f\u53e3\u64ad\u89c6\u9891\u505a\u6781\u7b80\u624b\u7ed8\u7b14\u8bb0\u98ce B-roll \u52a8\u753b\uff1a\u6d45\u8272\u7eb8\u611f\u5e95\u3001\u624b\u7ed8\u7ebf\u6761\u6216\u7eaf\u767d\u8f7b\u6295\u5f71\u5361\u3001\u753b\u9762\u53ea\u653e\u5173\u952e\u8bcd\uff0c\u53ef\u914d\u539f\u521b SVG \u5c0f\u89d2\u8272\u3001Q \u7248 PNG \u8d34\u56fe\u59ff\u52bf\u5305\u6216\u7eaf\u624b\u7ed8\u56fe\u6587\uff0c\u652f\u6301\u5706\u70b9 / \u80f6\u56ca / \u9876\u8fb9\u7ec6\u6761\u4e09\u79cd\u7ae0\u8282\u8fdb\u5ea6\u6761\u53ca 8-bit \u5c0f\u97f3\u6548\u3002\u5148\u5f55\u53e3\u64ad\uff0c\u518d\u6309\u5b57\u5e55 SRT \u7684\u771f\u5b9e\u65f6\u95f4\u6233\u9010\u6bb5\u505a\u753b\u9762\uff0c\u6e32\u67d3\u6210\u5e26\u97f3\u6548\u7248 + \u65e0\u58f0\u7248 mp4\uff08\u4ee5\u53ca\u53ef\u9009\u900f\u660e\u5e95\u9876\u90e8\u8fdb\u5ea6\u6761 .mov\uff09\uff0c\u653e\u5230\u526a\u8f91\u8f6f\u4ef6\u91cc\u5bf9\u5e94\u7684\u53e3\u64ad\u65f6\u95f4\u4e0a\u5c31\u80fd\u5bf9\u9f50\uff0c\u4e0d\u7528\u8c03\u901f\u3002\u5f53\u7528\u6237\u8bf4\u300c\u505a B-roll\u300d\u300c\u53e3\u64ad\u914d\u52a8\u753b\u300d\u300c\u7ad6\u5c4f\u624b\u7ed8\u52a8\u753b\u300d\u300c\u7ed9\u89c6\u9891\u914d\u753b\u9762\u300d\u300c\u624b\u7ed8\u98ce\u8bb2\u89e3\u52a8\u753b\u300d\u300c\u6309\u5b57\u5e55\u505a\u52a8\u753b\u300d\u300c\u505a\u8bb2\u89e3\u5c0f\u52a8\u753b\u300d\uff0c\u6216\u8005\u53d1\u6765 SRT \u5b57\u5e55\u548c\u6587\u7a3f\u60f3\u8981\u914d\u753b\u9762\u65f6\u4f7f\u7528\u3002\n---\n\n# mm-sketch-broll\uff1a\u6781\u7b80\u624b\u7ed8\u7b14\u8bb0\u98ce B-roll\n\n\u8fd9\u4e2a Ski"
     },
     {
+      "id": "oathdriven-rymac-4r-icm-audit-main-skill.md",
+      "name": "rymac-4r-icm-audit",
+      "repo": "oathdriven/rymac-4r-icm-audit",
+      "author": "oathdriven",
+      "url": "https://github.com/oathdriven/rymac-4r-icm-audit",
+      "skill_md_url": "https://raw.githubusercontent.com/oathdriven/rymac-4r-icm-audit/main/SKILL.md",
+      "summary": "The 4R audit for ICM folder systems: Read, Run, Reality, Report. A Claude Code skill that proves your AI workspace works, not just that it looks right.",
+      "category": "Other",
+      "tags": [
+        "ai-agents",
+        "audit",
+        "claude-code",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 19,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T05:55:12Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: rymac-4r-icm-audit\ndescription: Runs the 4R audit (Read, Run, Reality, Report) on an ICM workspace or any folder system an AI works from. Reads the structure, has a fresh agent with no memory do 1 real job in a throwaway copy, plants real mistakes to prove every guard catches what it claims, and writes a plain English report that lists EVERY finding, each measured and ranked by importanc"
+    },
+    {
+      "id": "maxxis20-ebo-workstation-skill-main-skill.md",
+      "name": "ebo-workstation-skill",
+      "repo": "Maxxis20/ebo-workstation-skill",
+      "author": "Maxxis20",
+      "url": "https://github.com/Maxxis20/ebo-workstation-skill",
+      "skill_md_url": "https://raw.githubusercontent.com/Maxxis20/ebo-workstation-skill/main/SKILL.md",
+      "summary": "Claude skill for Schneider EcoStruxure Building Operation 7.1: an AI agent writes, loads and binds Function Block programs and graphics through WorkStation, on your own EBO machine",
+      "category": "Other",
+      "tags": [],
+      "requirements": [
+        "None"
+      ],
+      "stars": 17,
+      "first_seen": "2026-12-31T05:48:13Z",
+      "last_updated": "2027-01-01T05:17:30Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: ebo-workstation\ndescription: Drive Schneider EcoStruxure Building Operation (EBO 7.1 WorkStation, Enterprise Server, the Function Block editor / Menta) on the Windows machine it is installed on, without hand clicking - create Function Block programs, load their logic from a generated .aut text file, save, read live values back, build and bind graphics, publish values over MQTT and take v"
+    },
+    {
       "id": "harrypatria-proof-cv-main-skill.md",
       "name": "proof-cv",
       "repo": "Harrypatria/proof-cv",
@@ -673,26 +743,6 @@
       "preview_snippet": "---\nname: proof-cv\ndescription: Evidence-first CV, r\u00e9sum\u00e9 and career/academic application coach. Use for substantive review or creation of CVs, r\u00e9sum\u00e9s, cover letters, personal statements, application answers, professional profiles, portfolios and interview stories; for evidence-led rewriting; and for factual, criteria-fit, readability or consistency audits. Do not use for generic definitions, tra"
     },
     {
-      "id": "maxxis20-ebo-workstation-skill-main-skill.md",
-      "name": "ebo-workstation-skill",
-      "repo": "Maxxis20/ebo-workstation-skill",
-      "author": "Maxxis20",
-      "url": "https://github.com/Maxxis20/ebo-workstation-skill",
-      "skill_md_url": "https://raw.githubusercontent.com/Maxxis20/ebo-workstation-skill/main/SKILL.md",
-      "summary": "Claude skill for Schneider EcoStruxure Building Operation 7.1: an AI agent writes, loads and binds Function Block programs and graphics through WorkStation, on your own EBO machine",
-      "category": "Other",
-      "tags": [],
-      "requirements": [
-        "None"
-      ],
-      "stars": 16,
-      "first_seen": "2026-12-31T05:48:13Z",
-      "last_updated": "2026-12-31T03:30:50Z",
-      "status": "active",
-      "failed_checks": 0,
-      "preview_snippet": "---\nname: ebo-workstation\ndescription: Drive Schneider EcoStruxure Building Operation (EBO 7.1 WorkStation, Enterprise Server, the Function Block editor / Menta) on the Windows machine it is installed on, without hand clicking - create Function Block programs, load their logic from a generated .aut text file, save, read live values back, build and bind graphics, publish values over MQTT and take v"
-    },
-    {
       "id": "rochacbruno-gcd-claude-skill-main-skill.md",
       "name": "gcd-claude-skill",
       "repo": "rochacbruno/gcd-claude-skill",
@@ -707,10 +757,30 @@
       ],
       "stars": 9,
       "first_seen": "2026-12-20T16:33:09Z",
-      "last_updated": "2026-12-30T11:22:29Z",
+      "last_updated": "2026-12-31T11:38:01Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: gcd\ndescription: >\n  Google Cloud Dedicated (GCD) and Cloud de Confiance (S3NS) sovereign cloud\n  expert. Use when working with sovereign Google Cloud regions, or when the user\n  mentions GCD, Google Cloud Dedicated, Cloud de Confiance, S3NS, sovereign\n  cloud, universe domain, apis-berlin-build0.goog, s3nsapis.fr,\n  u-germany-northeast1, u-france-east1, Trusted Partner Cloud, TPC, or da"
+    },
+    {
+      "id": "jerry046918-labor_rights_skills-master-skill.md",
+      "name": "labor_rights_skills",
+      "repo": "jerry046918/labor_rights_skills",
+      "author": "jerry046918",
+      "url": "https://github.com/jerry046918/labor_rights_skills",
+      "skill_md_url": "https://raw.githubusercontent.com/jerry046918/labor_rights_skills/master/SKILL.md",
+      "summary": "\u4e00\u4e2askill\u7528\u4e8e\u5206\u6790\u52b3\u52a8\u7ea0\u7eb7\u4e8b\u4ef6\uff0c\u5e76\u7ed9\u5458\u5de5\u63d0\u4f9b\u5207\u5b9e\u53ef\u884c\u7684\u6cd5\u5f8b\u610f\u89c1\uff0c\u76ee\u524d\u53ea\u652f\u6301\u4e2d\u56fd\u5927\u9646\u5730\u533a\u6cd5\u5f8b",
+      "category": "Other",
+      "tags": [],
+      "requirements": [
+        "None"
+      ],
+      "stars": 9,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:06:22Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: labor_rights_advisor\ndescription: Use when a user describes a labor dispute with their employer (e.g.,\n  dismissal, unpaid wages, contract issues, work injury, overtime disputes) and\n  needs legal analysis, evidence recommendations, and action guidance under PRC\n  labor law. Activates a structured investigation \u2192 legal research \u2192 opinion\n  drafting pipeline. Mainland China jurisdiction o"
     },
     {
       "id": "ai-safe-lens-vetaskill-main-skill.md",
@@ -777,7 +847,7 @@
       ],
       "stars": 8,
       "first_seen": "2026-12-28T05:41:18Z",
-      "last_updated": "2026-12-31T03:40:30Z",
+      "last_updated": "2027-01-01T05:06:53Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: tia-portal\ndescription: Drive Siemens TIA Portal (V21, STEP 7 Professional, WinCC Unified) and a simulated S7-1500 (S7-PLCSIM Advanced) without hand clicking - create a project from SCL text files, add a CPU, compile and read the error list as text, load the simulated CPU, bring it to RUN, read and write its values, and build a WinCC Unified operator screen by script and run it in the br"
@@ -827,7 +897,7 @@
       ],
       "stars": 6,
       "first_seen": "2026-12-28T05:41:18Z",
-      "last_updated": "2026-12-30T23:26:43Z",
+      "last_updated": "2026-12-31T06:41:29Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: aizee\ndescription: Sovereign AI engineering control plane \u2014 governed CLI + MCP tools that enforce policy, budget, guardrails, and audit on every agent action. Use when an agent needs enforcement (not advice) over LLM traffic, tool calls, memory, and workflows.\nlicense: MIT\n---\n\n# aiZee \u2014 governed agent operations\n\naiZee is a policy layer for AI coding agents. It is NOT an LLM, code\ngener"
@@ -852,7 +922,7 @@
       ],
       "stars": 6,
       "first_seen": "2026-12-28T05:41:18Z",
-      "last_updated": "2026-12-28T05:56:13Z",
+      "last_updated": "2026-12-31T21:35:32Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: jops-for-jenkins\ndescription: Design, configure and maintain Jenkins CI/CD, from controllers, agents, jobs and pipelines to build diagnosis, recovery and artifact verification. Use when the requested outcome depends on Jenkins or when evaluating whether Jenkins fits a project's automation needs. Judge relevance from the user's goal and how the project builds and delivers software.\n---\n\n#"
@@ -992,10 +1062,35 @@
       ],
       "stars": 4,
       "first_seen": "2026-12-31T05:48:13Z",
-      "last_updated": "2026-12-31T05:48:40Z",
+      "last_updated": "2026-12-31T18:39:36Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: mcp-code-mode\nskill_version: \"27\"\ndescription: \"Never run npm test, node --test, pnpm test, yarn test, bun test, pytest, cargo test, bun check, tsc, bun run build, vite build, biome check/lint, fly logs, docker logs, kubectl logs, git diff, git log, gh, or kubectl raw in shell: route them through mcp-code-mode test -- <cmd>, build -- <cmd>, wrap --preset <p> -- <cmd>, or run_code + spill"
+    },
+    {
+      "id": "u8961310-tw-edu-assessment-theory-main-skill.md",
+      "name": "tw-edu-assessment-theory",
+      "repo": "u8961310/tw-edu-assessment-theory",
+      "author": "u8961310",
+      "url": "https://github.com/u8961310/tw-edu-assessment-theory",
+      "skill_md_url": "https://raw.githubusercontent.com/u8961310/tw-edu-assessment-theory/main/SKILL.md",
+      "summary": "A Claude skill for educational testing and assessment: item analysis (difficulty, discrimination, distractors, reliability), Taiwan CAP / GSAT / AST / TVE exam report analysis, item writing and review (CC BY 4.0)\uff5c\u7d66 Claude \u7528\u7684\u6559\u80b2\u6e2c\u9a57\u8207\u8a55\u91cf Skill\uff1a\u8a66\u984c\u5206\u6790\uff08\u96e3\u5ea6\u3001\u9451\u5225\u5ea6\u3001\u8a98\u7b54\u529b\u3001\u4fe1\u5ea6\uff09\u3001\u6703\u8003\uff0f\u5b78\u6e2c\uff0f\u5206\u79d1\uff0f\u7d71\u6e2c\u5831\u8868\u89e3\u6790\u3001\u547d\u984c\u8207\u5be9\u984c\uff08CC BY 4.0\uff09",
+      "category": "Other",
+      "tags": [
+        "claude-skill",
+        "education",
+        "item-analysis",
+        "taiwan"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 4,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T02:50:07Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: tw-edu-assessment-theory\ndescription: >\n  \u6559\u80b2\u6e2c\u9a57\u8207\u8a55\u91cf\u7406\u8ad6\uff0b\u8a66\u984c\u5206\u6790\u3002\u89f8\u767c\u8a5e\uff1a\u300c\u8a66\u984c\u5206\u6790\u300d\u300c\u9451\u5225\u5ea6\u300d\u300c\u51fa\u5377\uff0f\u5be9\u984c\u300d\u300c\u4fe1\u5ea6\u6548\u5ea6\u300d\u300c\u6703\u8003\u5b78\u6e2c\u5831\u8868\u300d\u3002\n  \u7528\u9014\uff1a\u89e3\u6559\u6aa2\u8a55\u91cf\u8003\u984c\u3001\u8a08\u7b97 P\uff0fD\uff0fZ\u3001\u5206\u6790\u73ed\u7d1a\u4f5c\u7b54\u8cc7\u6599\u6216\u5927\u578b\u8003\u8a66\u5831\u8868\u3001\u5224\u65b7\u8a66\u984c\u54c1\u8cea\u4e26\u7d66\u547d\u984c\u5efa\u8b70\uff1b\n  \u51fa\u5377\u8207\u7de8\u6559\u6750\u6642\u63d0\u4f9b\u547d\u984c\u7406\u8ad6\u3001\u96e3\u5ea6\u914d\u7f6e\u7bc4\u672c\u8207\u5be9\u984c\u6aa2\u6838\u8868\u3002\n---\n\n# \u6559\u80b2\u6e2c\u9a57\u8207\u8a55\u91cf\uff08\u7406\u8ad6\u84b8\u993e\uff0b\u8a66\u984c\u5206\u6790\uff09\n\n\u4f86\u6e90\uff1a\u6559\u5e2b\u8cc7\u683c\u8003\u8a66\u300c\u6559\u80b2\u6e2c\u9a57\u8207\u8a55\u91cf\u300d110\u2013114 \u5e74\u8003\u9ede\u6574\u7406\uff0c\u52a0\u4e0a 115 \u5b78\u5e74\u5ea6\u6703\u8003\u3001\u5b78\u6e2c\u3001\u5206\u79d1\u3001\u7d71\u6e2c\u5831\u8868\u5206\u6790\u5be6\u4f5c\u3002\n\n## 1. \u8a55\u91cf\u76ee\u7684\uff08OF\uff0fFOR\uff0fAS\uff09\n\n| \u53d6\u5411 | \u8ab0\u53d7\u76ca | \u6642\u6a5f | \u5178\u578b\u4f8b\u5b50 |\n|---|---|---|---|\n| \u5c0d\u5b78\u7fd2\u7684\u8a55\u91cf OF | \u5bb6\u9577\u3001\u5b78\u6821\uff08\u5916\u90e8\u5224\u65b7\uff09 | \u5b78\u7fd2\u7d50\u675f | \u671f\u672b\u8003\u3001\u62ff\u8a55\u5206\u898f\u6e96\u8a55\u6700\u7d42\u4f5c\u54c1 |\n| \u70ba\u4e86\u5b78\u7fd2"
     },
     {
       "id": "cadenceux-monkeybread-mbs-plugin-skill-main-skill.md",
@@ -1096,6 +1191,31 @@
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: ats-job-hunter\ndescription: Conversational AI job hunter and 46-platform ATS scraper pack. Interviews the user (with optional resume review), builds a reusable candidate persona, shortlists matching companies across 182,373 direct employer career feeds, runs two-pass multi-ATS scraping and filtering, and ranks matching jobs with direct apply links. Also supports direct single-ATS power-u"
+    },
+    {
+      "id": "saintainable-in-this-town-thai-main-skill.md",
+      "name": "in-this-town-thai",
+      "repo": "Saintainable/in-this-town-thai",
+      "author": "Saintainable",
+      "url": "https://github.com/Saintainable/in-this-town-thai",
+      "skill_md_url": "https://raw.githubusercontent.com/Saintainable/in-this-town-thai/main/SKILL.md",
+      "summary": "\u0e2a\u0e01\u0e34\u0e25 Claude Code \u0e17\u0e33\u0e04\u0e25\u0e34\u0e1b\u0e1a\u0e25\u0e47\u0e2d\u0e01 3 \u0e21\u0e34\u0e15\u0e34\u0e41\u0e19\u0e27 \"\u0e43\u0e19\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e19\u0e35\u0e49...\" \u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22 \u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48\u0e04\u0e34\u0e14\u0e1a\u0e17\u0e08\u0e19\u0e44\u0e14\u0e49\u0e27\u0e34\u0e14\u0e35\u0e42\u0e2d \u00b7 Thai \"In this town\" 3D shorts skill for Claude Code",
+      "category": "Other",
+      "tags": [
+        "claude-code",
+        "claude-skills",
+        "remotion",
+        "shorts"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 3,
+      "first_seen": "2026-12-31T05:48:13Z",
+      "last_updated": "2026-12-31T05:46:52Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: in-this-town-thai\ndescription: \u0e17\u0e33\u0e04\u0e25\u0e34\u0e1b\u0e41\u0e19\u0e27\u0e15\u0e31\u0e49\u0e07\u0e41\u0e19\u0e27 \"\u0e43\u0e19\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e19\u0e35\u0e49...\" (In this town) \u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22\u0e41\u0e1a\u0e1a\u0e04\u0e23\u0e1a\u0e08\u0e1a\u0e43\u0e19\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07 \u0e15\u0e31\u0e27\u0e25\u0e30\u0e04\u0e23\u0e1a\u0e25\u0e47\u0e2d\u0e01 3 \u0e21\u0e34\u0e15\u0e34 \u0e41\u0e2a\u0e07\u0e41\u0e14\u0e14\u0e2a\u0e27\u0e22 \u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1e\u0e32\u0e01\u0e22\u0e4c\u0e08\u0e32\u0e01 Google AI Studio \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e15\u0e31\u0e27\u0e40\u0e2d\u0e07 \u0e0b\u0e31\u0e1a\u0e44\u0e17\u0e22\u0e15\u0e23\u0e07\u0e04\u0e33 \u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e2a\u0e31\u0e07\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c\u0e40\u0e2d\u0e07. Use when the user says \"\u0e43\u0e19\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e19\u0e35\u0e49\", \"in this town\", \"\u0e17\u0e33\u0e04\u0e25\u0e34\u0e1b\u0e1a\u0e25\u0e47\u0e2d\u0e01 3D\", \"\u0e17\u0e33\u0e04\u0e25\u0e34\u0e1b\u0e41\u0e19\u0e27 Roblox\", \"\u0e04\u0e34\u0e14\u0e1a\u0e17\u0e43\u0e2b\u0e49\u0e2b\u0e19\u0e48\u0e2d\u0e22\", \"\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e43\u0e2b\u0e49\u0e2b\u0e19\u0e48\u0e2d\u0e22\" inside this skill's folder, gives a story ide"
     },
     {
       "id": "kalyanm45-ai-news-editorial-skill-main-skill.md",
@@ -1367,7 +1487,7 @@
       ],
       "stars": 1,
       "first_seen": "2026-12-25T05:27:02Z",
-      "last_updated": "2026-12-31T05:22:52Z",
+      "last_updated": "2027-01-01T05:28:35Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: universal-realism-intelligence\ndescription: >\n  Improve AI-generated images, videos, websites, UI, animations, slides and\n  designs using real-world visual, physical, human-behaviour and\n  cinematography principles. Use when creating, evaluating or improving\n  realistic AI-generated visual content, writing production prompts for\n  image/video generators, or fixing generic AI-looking resu"
@@ -1417,7 +1537,7 @@
       ],
       "stars": 1,
       "first_seen": "2026-12-31T05:48:13Z",
-      "last_updated": "2026-12-31T04:15:14Z",
+      "last_updated": "2027-01-01T03:07:46Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: arsenal\ndescription: Choose ARSENAL skills, coordinate specialist workflows, or resume work across AI agents and chats (lanjut, pindah agent, serah terima).\nlicense: MIT\n---\n\n# ARSENAL Skill Router\n\nARSENAL is both a portfolio of focused skills and a portable work layer across AI agents. Choose the fewest skills that materially improve the result; keep reusable skills and project handoff"
@@ -1442,10 +1562,60 @@
       ],
       "stars": 1,
       "first_seen": "2026-12-31T05:48:13Z",
-      "last_updated": "2026-12-31T05:45:42Z",
+      "last_updated": "2026-12-31T22:55:17Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: awesome-builder-brief\ndescription: Use when a user asks to set up, customize, schedule, or run Awesome Builder Brief digests (Morning Briefs, X Deep Debates, Builder Podcasts, YouTube Deep-Nav guides, Builder Blog RSS digests, or GitHub Trending & Hacker News briefs), or pastes a YouTube or engineering blog URL for a technical breakdown\n---\n\n# Awesome Builder Brief\n\n## Overview\n\nResolve "
+    },
+    {
+      "id": "bhargow-x9-production-audit-main-skill.md",
+      "name": "production-audit",
+      "repo": "bhargow-x9/production-audit",
+      "author": "bhargow-x9",
+      "url": "https://github.com/bhargow-x9/production-audit",
+      "skill_md_url": "https://raw.githubusercontent.com/bhargow-x9/production-audit/main/SKILL.md",
+      "summary": "Claude Code skill: 103-check production readiness audit. Security, database, performance, payments, privacy, AI. A check passes only when tested.",
+      "category": "Other",
+      "tags": [
+        "ai-coding",
+        "checklist",
+        "claude",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:09:30Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: production-audit\ndescription: This skill should be used while building or changing any website, web app or backend (database, API, auth, uploads, payments, deployment, AI features), and to report whether it is ready to ship, using 103 checks covering security, database, performance, reliability, privacy and more. Trigger on writing or editing such code, and on \"production audit\", \"vibesh"
+    },
+    {
+      "id": "chordpli-asis-tobe-main-skill.md",
+      "name": "asis-tobe",
+      "repo": "chordpli/asis-tobe",
+      "author": "chordpli",
+      "url": "https://github.com/chordpli/asis-tobe",
+      "skill_md_url": "https://raw.githubusercontent.com/chordpli/asis-tobe/main/SKILL.md",
+      "summary": "Turns a PR into one before/after page: data, API, screen, rollback.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 1,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T04:12:09Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: asis-tobe\ndescription: Turns one change (a PR, a branch, an uncommitted working tree, a bundle of PRs across several repos, or an issue) into one HTML page. Each layer (data, API payload, server behavior, screen, user outcome) shows AS-IS and TO-BE side by side, and a causal chain links the layers. Follow this skill even when not invoked by name for Korean requests like \"AS-IS TO-BE \uc815\ub9ac\ud574\uc918"
     },
     {
       "id": "one-prompt-man-xqc-rage-prompt-main-skill.md",
@@ -2348,31 +2518,6 @@
       "preview_snippet": "---\nname: manager-worker-policy-nimbalyst\ndescription: \u7528\u4e8e Nimbalyst \u91cc Claude Code / Codex \u9879\u76ee\u7684\u5927\u4efb\u52a1\u3002\u8bb0\u5f55\u9700\u6c42\u4e0e\u8f93\u5165\u5206\u7c7b\uff0c\u7528\u4efb\u52a1\u5361\u8def\u7531\u3001\u6d3e\u53d1\u3001\u9a8c\u6536\u548c\u4ea4\u63a5\uff1b\u53ef\u9009\u542f\u7528 Claude Code \u9879\u76ee hook\u3002\u662f\u5426\u542f\u7528\u5148\u770b config.local.json \u7684 start\uff0c\u7f3a\u9879\u518d\u770b config.json\uff08ask \u9ed8\u8ba4\u3001auto\u3001manual\uff09\uff1b\u666e\u901a\u804a\u5929\u3001\u95ee\u7b54\u548c\u5355\u6b65\u5c0f\u6539\u4e0d\u89e6\u53d1\u3002\n---\n\n# \u7ecf\u7406\u4e0e worker \u534f\u4f5c\n\n\u6309\u5b9e\u9645\u89d2\u8272\u6267\u884c\u3002\u7ecf\u7406\u63a8\u8fdb\u5168\u5c40\uff0c\u5df2\u6709\u4efb\u52a1\u5361\u7684 worker \u53ea\u6267\u884c\u8be5\u5361\u3002\n\u672c\u6587\u4ef6\u4e2d\u7684\u6240\u6709\u811a\u672c\u8def\u5f84\u90fd\u76f8\u5bf9 skill \u6839\u76ee\u5f55\uff1b\u547d\u4ee4\u987b\u5728\u8be5\u76ee\u5f55\u8fd0\u884c\uff0c\u6216\u6362\u6210\u7edd\u5bf9\u8def\u5f84\u3002\n\u5b57\u6bb5\u3001\u5b8c\u6574\u793a\u4f8b\u548c hook \u7ec6\u8282\u89c1 [Nimbalyst \u7ea6\u5b9a](references/nimbalyst.md)\u3002\n\n## "
     },
     {
-      "id": "saintainable-in-this-town-thai-main-skill.md",
-      "name": "in-this-town-thai",
-      "repo": "Saintainable/in-this-town-thai",
-      "author": "Saintainable",
-      "url": "https://github.com/Saintainable/in-this-town-thai",
-      "skill_md_url": "https://raw.githubusercontent.com/Saintainable/in-this-town-thai/main/SKILL.md",
-      "summary": "\u0e2a\u0e01\u0e34\u0e25 Claude Code \u0e17\u0e33\u0e04\u0e25\u0e34\u0e1b\u0e1a\u0e25\u0e47\u0e2d\u0e01 3 \u0e21\u0e34\u0e15\u0e34\u0e41\u0e19\u0e27 \"\u0e43\u0e19\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e19\u0e35\u0e49...\" \u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22 \u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48\u0e04\u0e34\u0e14\u0e1a\u0e17\u0e08\u0e19\u0e44\u0e14\u0e49\u0e27\u0e34\u0e14\u0e35\u0e42\u0e2d \u00b7 Thai \"In this town\" 3D shorts skill for Claude Code",
-      "category": "Other",
-      "tags": [
-        "claude-code",
-        "claude-skills",
-        "remotion",
-        "shorts"
-      ],
-      "requirements": [
-        "None"
-      ],
-      "stars": 0,
-      "first_seen": "2026-12-31T05:48:13Z",
-      "last_updated": "2026-12-31T05:46:52Z",
-      "status": "active",
-      "failed_checks": 0,
-      "preview_snippet": "---\nname: in-this-town-thai\ndescription: \u0e17\u0e33\u0e04\u0e25\u0e34\u0e1b\u0e41\u0e19\u0e27\u0e15\u0e31\u0e49\u0e07\u0e41\u0e19\u0e27 \"\u0e43\u0e19\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e19\u0e35\u0e49...\" (In this town) \u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22\u0e41\u0e1a\u0e1a\u0e04\u0e23\u0e1a\u0e08\u0e1a\u0e43\u0e19\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07 \u0e15\u0e31\u0e27\u0e25\u0e30\u0e04\u0e23\u0e1a\u0e25\u0e47\u0e2d\u0e01 3 \u0e21\u0e34\u0e15\u0e34 \u0e41\u0e2a\u0e07\u0e41\u0e14\u0e14\u0e2a\u0e27\u0e22 \u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1e\u0e32\u0e01\u0e22\u0e4c\u0e08\u0e32\u0e01 Google AI Studio \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e15\u0e31\u0e27\u0e40\u0e2d\u0e07 \u0e0b\u0e31\u0e1a\u0e44\u0e17\u0e22\u0e15\u0e23\u0e07\u0e04\u0e33 \u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e2a\u0e31\u0e07\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c\u0e40\u0e2d\u0e07. Use when the user says \"\u0e43\u0e19\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e19\u0e35\u0e49\", \"in this town\", \"\u0e17\u0e33\u0e04\u0e25\u0e34\u0e1b\u0e1a\u0e25\u0e47\u0e2d\u0e01 3D\", \"\u0e17\u0e33\u0e04\u0e25\u0e34\u0e1b\u0e41\u0e19\u0e27 Roblox\", \"\u0e04\u0e34\u0e14\u0e1a\u0e17\u0e43\u0e2b\u0e49\u0e2b\u0e19\u0e48\u0e2d\u0e22\", \"\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e43\u0e2b\u0e49\u0e2b\u0e19\u0e48\u0e2d\u0e22\" inside this skill's folder, gives a story ide"
-    },
-    {
       "id": "guaikei-xiao-hong-shu-self-evolution-main-skill.md",
       "name": "xiao-hong-shu-self-evolution",
       "repo": "guaikei/xiao-hong-shu-self-evolution",
@@ -2542,10 +2687,335 @@
       ],
       "stars": 0,
       "first_seen": "2026-12-31T05:48:13Z",
-      "last_updated": "2026-12-31T05:48:17Z",
+      "last_updated": "2026-12-31T06:18:57Z",
       "status": "active",
       "failed_checks": 0,
       "preview_snippet": "---\nname: pstack-essentials\ndescription: Install and teach pstack (Poteto/Lauren Tan's rigorous AI-engineering skill pack) trimmed for non-programmers, on Claude Code or Tencent WorkBuddy. Use when the user mentions pstack, poteto, \u571f\u8c46\u59d0\u6280\u80fd\u5305, or WorkBuddy \u6280\u80fd; wants to install, update, or clean up pstack; asks what /poteto-mode or any pstack command does; wants their AI to work more rigorously (verify"
+    },
+    {
+      "id": "guaikei-xiao-hong-shu-energy-main-skill.md",
+      "name": "xiao-hong-shu-energy",
+      "repo": "guaikei/xiao-hong-shu-energy",
+      "author": "guaikei",
+      "url": "https://github.com/guaikei/xiao-hong-shu-energy",
+      "skill_md_url": "https://raw.githubusercontent.com/guaikei/xiao-hong-shu-energy/main/SKILL.md",
+      "summary": "\u5c0f\u7ea2shu\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff1a\u73af\u4fdd/\u5149\u4f0f/\u6c61\u6c34/\u50a8\u80fd\u5173\u952e\u8bcd\u641c\u7d22\u8fd4\u56de\u7b14\u8bb0\u5185\u5bb9\u4e0e\u4e92\u52a8\u5b57\u6bb5\uff0c\u516c\u5f00\u6570\u636e\u53ea\u8bfb\u3001\u8f93\u51fa\u7ed3\u6784\u5316 JSON\uff0c\u6309\u9700\u53d6\u56de\u3001\u975e\u884c\u60c5\u6570\u636e (XHS environmental energy procurement data: keyword search for environmental, photovoltaic and energy keywords, public notes and engagement fields, on-demand fetch, structured JSON)",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-skills",
+        "claude-code-skills",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:06:12Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nslug: xiao-hong-shu-energy\nname: xiao-hong-shu-energy\ndisplayName: \u5c0f\u7ea2shu\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff5c\u7b14\u8bb0\u5185\u5bb9\u00b7\u4e92\u52a8\u00b7\u6309\u9700\u53d6\u56de\nsummary: \u5c0f\u7ea2\u4e66\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u6240\u9700\u7684\u516c\u5f00\u6570\u636e\uff08\u53ea\u8bfb\uff09\uff1a\u6309\u73af\u4fdd/\u5149\u4f0f/\u6c61\u6c34/\u50a8\u80fd\u5173\u952e\u8bcd\u641c\u7d22\u8fd4\u56de\u7b14\u8bb0 desc/content \u4e0e\u4e92\u52a8\u5b57\u6bb5\u3002\u8f93\u51fa\u7ed3\u6784\u5316 JSON\uff0c\u4e3a\u73af\u4fdd\u80fd\u6e90\u8206\u60c5\u89c2\u5bdf\u63d0\u4f9b\u516c\u5f00\u5185\u5bb9\u6570\u636e\u6e90\uff0c\u6309\u9700\u53d6\u56de\u3001\u4e0d\u81ea\u52a8\u66f4\u65b0\u3002\u9002\u7528\u4e8e\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u7b14\u8bb0\u8868\u73b0\u3002\u89e6\u53d1\u8bcd\uff1a\u5c0f\u7ea2\u4e66\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3001\u5c0f\u7ea2\u4e66\u73af\u4fdd\u80fd\u6e90\u5185\u5bb9\u3001xhs energy\u3002\ndescription: \"\u5c0f\u7ea2\u4e66\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u53ea\u8bfb\u6280\u80fd\uff1a\u5173\u952e\u8bcd\u641c\u7b14\u8bb0\u3001\u7206\u6b3e\u9009\u9898\u3001\u7b14\u8bb0\u8be6\u60c5\u3001\u8bc4\u8bba\u8206\u60c5\u3001\u535a\u4e3b\u4f5c\u54c1\u3001\u7c89\u4e1d\u83b7\u8d5e\u4e0e\u6536\u85cf\uff1b\u9002\u5408\u516c\u5f00\u5185\u5bb9\u7814\u7a76\u3001\u9009\u9898\u6d1e\u5bdf\u3001\u5bf9\u6807\u8d26\u53f7\u5206\u6790\u3001\u8bc4\u8bba\u533a\u89c2\u70b9\u5f52\u7eb3\u3002\u8fd4\u56de\u63a5\u53e3\u5f53\u6b21\u5feb\u7167\uff0c\u65f6\u6548\u6027\u4ee5\u63a5\u53e3\u4e3a\u51c6\u3002\u4e0d\u91c7\u96c6\u79c1\u4fe1\u3001\u624b\u673a\u53f7\u3001\u5fae\u4fe1\u53f7\u7b49\u975e\u516c\u5f00\u8054\u7cfb\u65b9\u5f0f\u3002\u8f93\u51fa"
+    },
+    {
+      "id": "rockstar-automations-agentmob-skill-main-skill.md",
+      "name": "agentmob-skill",
+      "repo": "rockstar-automations/agentmob-skill",
+      "author": "rockstar-automations",
+      "url": "https://github.com/rockstar-automations/agentmob-skill",
+      "skill_md_url": "https://raw.githubusercontent.com/rockstar-automations/agentmob-skill/main/SKILL.md",
+      "summary": "Agent skill: give your AI agent its own real US mobile number (texts, codes, calls via your voice agent). getagent.mobile",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-skills",
+        "mcp"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:02:23Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: agentmob\ndescription: Give this agent its own real US mobile number through AgentMob (getagent.mobile). Use when the user asks you to text someone, read texts sent to their number, get a verification code (SMS or short code), or place a call through their own voice agent. Needs the user's AgentMob key in AGENTMOB_KEY.\nlicense: MIT\nhomepage: https://getagent.mobile\n---\n\n# AgentMob: a real"
+    },
+    {
+      "id": "mai-senpai-1202-better-call-agent-main-skill.md",
+      "name": "better-call-agent",
+      "repo": "mai-senpai-1202/better-call-agent",
+      "author": "mai-senpai-1202",
+      "url": "https://github.com/mai-senpai-1202/better-call-agent",
+      "skill_md_url": "https://raw.githubusercontent.com/mai-senpai-1202/better-call-agent/main/SKILL.md",
+      "summary": "Better Call Agent \u2014 a sharper, more precise lawyer agent skill. Pick your country, find the angle, win the case ordinary lawyers would lose.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "claude-skills",
+        "criminal-defense"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T05:57:35Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: better-call-agent\ndescription: Street-smart, defense-minded legal agent \u2014 sharper and more precise than an ordinary lawyer. Global edition. Intake facts first, identify jurisdiction, run the Goodman loophole audit, downgrade the charge/claim, hunt procedure and evidence holes, give negotiation scripts, risks and deadlines. Sharp tongue, clean hands \u2014 never fabricates.\n---\n\n# better-call-"
+    },
+    {
+      "id": "tonydzi-hot-session-search-main-skill.md",
+      "name": "hot-session-search",
+      "repo": "tonydzi/hot-session-search",
+      "author": "tonydzi",
+      "url": "https://github.com/tonydzi/hot-session-search",
+      "skill_md_url": "https://raw.githubusercontent.com/tonydzi/hot-session-search/main/SKILL.md",
+      "summary": "Search the last 14 days of ALL your coding-agent sessions (Claude Code, Codex, Gemini CLI) in one place. One Python file, stdlib + SQLite FTS5, no LLM, no server. Works without distillation.",
+      "category": "Other",
+      "tags": [
+        "agent-memory",
+        "claude-code",
+        "claude-skills",
+        "codex"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T05:55:31Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: hot-session-search\ndescription: Search the last 14 days of ALL agent sessions (Claude Code, Codex, Gemini CLI, any JSONL) before starting work. Use when the user says \"recall\", \"did we do this already\", \"find that session\", \"what did we decide about X\", or before building something that may already exist.\n---\n\n# Hot session search\n\nOne local index over every agent session from the last 1"
+    },
+    {
+      "id": "guaikei-kuaishou-energy-main-skill.md",
+      "name": "kuaishou-energy",
+      "repo": "guaikei/kuaishou-energy",
+      "author": "guaikei",
+      "url": "https://github.com/guaikei/kuaishou-energy",
+      "skill_md_url": "https://raw.githubusercontent.com/guaikei/kuaishou-energy/main/SKILL.md",
+      "summary": "\u5feb\u624b\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff1a\u73af\u4fdd/\u5149\u4f0f/\u6c61\u6c34/\u50a8\u80fd\u5173\u952e\u8bcd\u641c\u7d22\u8fd4\u56de\u4f5c\u54c1\u5185\u5bb9\u4e0e\u4e92\u52a8\u5b57\u6bb5\uff0c\u516c\u5f00\u6570\u636e\u53ea\u8bfb\u3001\u8f93\u51fa\u7ed3\u6784\u5316 JSON\uff0c\u6309\u9700\u53d6\u56de\u3001\u975e\u884c\u60c5\u6570\u636e (Kuaishou environmental energy procurement data: keyword search for environmental, photovoltaic and energy keywords, public posts and engagement fields, on-demand fetch, structured JSON)",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-skills",
+        "claude-code-skills",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T05:49:16Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nslug: kuaishou-energy\nname: kuaishou-energy\ndisplayName: \u5feb\u624b\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff5c\u5173\u952e\u8bcd\u5185\u5bb9\u00b7\u4e92\u52a8\u00b7\u6309\u9700\u53d6\u56de\nsummary: \u5feb\u624b\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u6240\u9700\u7684\u516c\u5f00\u6570\u636e\uff08\u53ea\u8bfb\uff09\uff1a\u6309\u73af\u4fdd/\u5149\u4f0f/\u6c61\u6c34/\u50a8\u80fd\u5173\u952e\u8bcd\u641c\u7d22\u8fd4\u56de\u4f5c\u54c1 caption/content \u4e0e\u4e92\u52a8\u5b57\u6bb5\u3002\u8f93\u51fa\u7ed3\u6784\u5316 JSON\uff0c\u4e3a\u73af\u4fdd\u80fd\u6e90\u8206\u60c5\u89c2\u5bdf\u63d0\u4f9b\u516c\u5f00\u5185\u5bb9\u6570\u636e\u6e90\uff0c\u6309\u9700\u53d6\u56de\u3001\u4e0d\u81ea\u52a8\u66f4\u65b0\u3002\u9002\u7528\u4e8e\u770b\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3002\u89e6\u53d1\u8bcd\uff1a\u5feb\u624b\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3001\u5feb\u624b\u73af\u4fdd\u80fd\u6e90\u5185\u5bb9\u3001kuaishou energy\u3002\ndescription: \"\u5feb\u624b\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u53ea\u8bfb\u6280\u80fd\uff1a\u5173\u952e\u8bcd\u641c\u89c6\u9891\u3001\u535a\u4e3b\u4f5c\u54c1\u4e0e\u7c89\u4e1d\u6570\u636e\u3001\u89c6\u9891\u8bc4\u8bba\uff1b\u9002\u5408\u516c\u5f00\u5185\u5bb9\u7814\u7a76\u3001\u9009\u9898\u6d1e\u5bdf\u3001\u5bf9\u6807\u8d26\u53f7\u5206\u6790\u3001\u8bc4\u8bba\u533a\u89c2\u70b9\u5f52\u7eb3\u3002\u8fd4\u56de\u63a5\u53e3\u5f53\u6b21\u5feb\u7167\uff0c\u65f6\u6548\u6027\u4ee5\u63a5\u53e3\u4e3a\u51c6\u3002\u4e0d\u91c7\u96c6\u79c1\u4fe1\u3001\u624b\u673a\u53f7\u3001\u5fae\u4fe1\u53f7\u7b49\u975e\u516c\u5f00\u8054\u7cfb\u65b9\u5f0f\u3002\u8f93\u51fa JSON\uff0c\u4e0d\u767b\u5f55\u4e0d\u53d1\u5e03\u3002\u89e6\u53d1\u8bcd\uff1a\u5feb\u624b\u3001Ku"
+    },
+    {
+      "id": "guaikei-tiktok-energy-main-skill.md",
+      "name": "tiktok-energy",
+      "repo": "guaikei/tiktok-energy",
+      "author": "guaikei",
+      "url": "https://github.com/guaikei/tiktok-energy",
+      "skill_md_url": "https://raw.githubusercontent.com/guaikei/tiktok-energy/main/SKILL.md",
+      "summary": "TikTok\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff1a\u73af\u4fdd/\u5149\u4f0f/\u6c61\u6c34/\u50a8\u80fd\u5173\u952e\u8bcd\u641c\u7d22\u8fd4\u56de\u4f5c\u54c1\u5185\u5bb9\u4e0e\u4e92\u52a8\u5b57\u6bb5\uff0c\u516c\u5f00\u6570\u636e\u53ea\u8bfb\u3001\u8f93\u51fa\u591a\u8bed\u8a00\u7ed3\u6784\u5316 JSON\uff0c\u6309\u9700\u53d6\u56de\u3001\u975e\u884c\u60c5\u6570\u636e (TikTok environmental energy procurement data: keyword search for environmental, photovoltaic and energy keywords, public posts and engagement fields, on-demand fetch, multilingual structured JSON)",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-skills",
+        "claude-code-skills",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T05:30:07Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nslug: tiktok-energy\nname: tiktok-energy\ndisplayName: TikTok\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff5c\u5173\u952e\u8bcd\u5185\u5bb9\u00b7\u4e92\u52a8\u00b7\u6309\u9700\u53d6\u56de\nsummary: TikTok\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u6240\u9700\u7684\u516c\u5f00\u6570\u636e\uff08\u53ea\u8bfb\uff09\uff1a\u6309\u73af\u4fdd/\u5149\u4f0f/\u6c61\u6c34/\u50a8\u80fd\u5173\u952e\u8bcd\u641c\u7d22\u8fd4\u56de\u4f5c\u54c1 desc \u4e0e\u4e92\u52a8\u5b57\u6bb5\u3002\u8f93\u51fa\u591a\u8bed\u8a00\u7ed3\u6784\u5316 JSON\uff0c\u4e3a\u73af\u4fdd\u80fd\u6e90\u8206\u60c5\u89c2\u5bdf\u63d0\u4f9b\u516c\u5f00\u5185\u5bb9\u6570\u636e\u6e90\uff0c\u6309\u9700\u53d6\u56de\u3001\u4e0d\u81ea\u52a8\u66f4\u65b0\u3002\u9002\u7528\u4e8e\u770b\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3002\u89e6\u53d1\u8bcd\uff1aTikTok\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3001TikTok\u73af\u4fdd\u80fd\u6e90\u5185\u5bb9\u3001tiktok energy\u3002\ndescription: \"TikTok\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u53ea\u8bfb\u6280\u80fd\uff1a\u5173\u952e\u8bcd\u641c\u89c6\u9891\u3001\u535a\u4e3b\u4f5c\u54c1\u3001\u89c6\u9891\u8bc4\u8bba\uff1b\u9002\u5408\u516c\u5f00\u5185\u5bb9\u7814\u7a76\u3001\u9009\u9898\u6d1e\u5bdf\u3001\u5bf9\u6807\u8d26\u53f7\u5206\u6790\u3001\u8bc4\u8bba\u533a\u89c2\u70b9\u5f52\u7eb3\u3002\u8fd4\u56de\u63a5\u53e3\u5f53\u6b21\u5feb\u7167\uff0c\u65f6\u6548\u6027\u4ee5\u63a5\u53e3\u4e3a\u51c6\u3002\u4e0d\u91c7\u96c6\u79c1\u4fe1\u3001\u624b\u673a\u53f7\u3001\u5fae\u4fe1\u53f7\u7b49\u975e\u516c\u5f00\u8054\u7cfb\u65b9\u5f0f\u3002\u8f93\u51fa JSON\uff0c\u4e0d\u767b\u5f55\u4e0d\u53d1\u5e03\u3002\u89e6\u53d1\u8bcd\uff1aTikT"
+    },
+    {
+      "id": "guaikei-weibo-energy-main-skill.md",
+      "name": "weibo-energy",
+      "repo": "guaikei/weibo-energy",
+      "author": "guaikei",
+      "url": "https://github.com/guaikei/weibo-energy",
+      "skill_md_url": "https://raw.githubusercontent.com/guaikei/weibo-energy/main/SKILL.md",
+      "summary": "\u5fae\u535a\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff1a\u70ed\u641c\u699c/\u5173\u952e\u8bcd\u641c\u7d22/\u5355\u6761\u5fae\u535a\u8bc4\u8bba\uff0c\u516c\u5f00\u6570\u636e\u53ea\u8bfb\u3001\u8f93\u51fa\u7ed3\u6784\u5316 JSON\uff0c\u6309\u9700\u53d6\u56de\u3001\u975e\u884c\u60c5\u6570\u636e (Weibo environmental energy procurement data: hot search, keyword search, post comments, public read-only, structured JSON)",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-skills",
+        "claude-code-skills",
+        "claude-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T05:12:08Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nslug: weibo-energy\nname: weibo-energy\ndisplayName: \u5fae\u535a\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff5c\u70ed\u641c\u699c\u00b7\u5173\u952e\u8bcd\u641c\u7d22\u00b7\u5fae\u535a\u8bc4\u8bba\nsummary: \u5fae\u535a\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u6240\u9700\u7684\u516c\u5f00\u6570\u636e\uff08\u53ea\u8bfb\uff09\uff1ahot-cli \u8fd4\u56de\u5b9e\u65f6\u70ed\u641c\u699c\uff0csearch-cli \u6309\u5173\u952e\u8bcd\u8fd4\u56de\u5fae\u535a/\u8bdd\u9898/\u7528\u6237\uff0ccomment-cli \u8fd4\u56de\u5355\u6761\u5fae\u535a\u8bc4\u8bba\u3002\u8f93\u51fa\u7ed3\u6784\u5316 JSON\uff0c\u6309\u9700\u53d6\u56de\u3001\u4e0d\u81ea\u52a8\u66f4\u65b0\u3002\u9002\u7528\u4e8e\u770b\u5fae\u535a\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u4e0e\u884c\u4e1a\u8bdd\u9898\u5185\u5bb9\u8868\u73b0\u3002\u89e6\u53d1\u8bcd\uff1a\u5fae\u535a\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3001\u5fae\u535a\u70ed\u641c\u3001\u5fae\u535a\u641c\u7d22\u3001\u5fae\u535a\u8bc4\u8bba\u3001weibo energy\u3002\ndescription: \u5fae\u535a\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u53ea\u8bfb\uff1a\u70ed\u641c\u699c\u3001\u5173\u952e\u8bcd\u641c\u7d22\u3001\u5355\u6761\u5fae\u535a\u8bc4\u8bba\u3002\u89e6\u53d1\uff1a\u5fae\u535a\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3001\u5fae\u535a\u70ed\u641c\u3001\u5fae\u535a\u641c\u7d22\u3001\u5fae\u535a\u8bc4\u8bba\u3001weibo energy\u3002\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001\u5feb\u624b\u3001B\u7ad9\u3001\u516c\u4f17\u53f7\u4e0d\u8981\u7528\u672c\u6280\u80fd\u3002weibo hot\u3001weibo search\u3001weib"
+    },
+    {
+      "id": "guaikei-douyin-energy-main-skill.md",
+      "name": "douyin-energy",
+      "repo": "guaikei/douyin-energy",
+      "author": "guaikei",
+      "url": "https://github.com/guaikei/douyin-energy",
+      "skill_md_url": "https://raw.githubusercontent.com/guaikei/douyin-energy/main/SKILL.md",
+      "summary": "\u6296\u97f3\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff1a\u73af\u4fdd/\u5149\u4f0f/\u6c61\u6c34/\u50a8\u80fd\u5173\u952e\u8bcd\u641c\u7d22\u8fd4\u56de\u516c\u5f00\u5185\u5bb9\u4e0e\u4e92\u52a8\u5b57\u6bb5\uff0c\u516c\u5f00\u6570\u636e\u53ea\u8bfb\u3001\u8f93\u51fa\u7ed3\u6784\u5316 JSON\uff0c\u6309\u9700\u53d6\u56de\u3001\u975e\u884c\u60c5\u6570\u636e (Douyin environmental energy procurement data: keyword search for environmental, photovoltaic and energy keywords, public posts and engagement fields, on-demand fetch, structured JSON)",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-skills",
+        "analytics",
+        "claude-code-skills"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T03:52:00Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nslug: douyin-energy\nname: douyin-energy\ndisplayName: \u6296\u97f3\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\uff5c\u5173\u952e\u8bcd\u5185\u5bb9\u00b7\u4e92\u52a8\u00b7\u6309\u9700\u53d6\u56de\nsummary: \u6296\u97f3\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u6240\u9700\u7684\u516c\u5f00\u6570\u636e\uff08\u53ea\u8bfb\uff09\uff1a\u6309\u73af\u4fdd/\u5149\u4f0f/\u6c61\u6c34/\u50a8\u80fd\u5173\u952e\u8bcd\u641c\u7d22\u8fd4\u56de\u4f5c\u54c1 desc \u4e0e\u4e92\u52a8\u5b57\u6bb5\u3002\u8f93\u51fa\u7ed3\u6784\u5316 JSON\uff0c\u4e3a\u73af\u4fdd\u80fd\u6e90\u8206\u60c5\u89c2\u5bdf\u63d0\u4f9b\u516c\u5f00\u5185\u5bb9\u6570\u636e\u6e90\uff0c\u6309\u9700\u53d6\u56de\u3001\u4e0d\u81ea\u52a8\u66f4\u65b0\u3002\u9002\u7528\u4e8e\u770b\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3002\u89e6\u53d1\u8bcd\uff1a\u6296\u97f3\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u3001\u6296\u97f3\u73af\u4fdd\u80fd\u6e90\u5185\u5bb9\u3001douyin energy\u3002\ndescription: \u6296\u97f3\u73af\u4fdd\u80fd\u6e90\u62db\u91c7\u5546\u673a\u53ea\u8bfb\uff1a\u5173\u952e\u8bcd\u641c\u89c6\u9891/\u56fe\u6587\u3001\u7528\u6237/\u8fbe\u4eba\u641c\u7d22\u3001\u535a\u4e3b\u4f5c\u54c1\u3001\u4f5c\u54c1\u8be6\u60c5\u3001\u8bc4\u8bba\u3001\u70ed\u699c\uff1b\u9002\u5408\u516c\u5f00\u5185\u5bb9\u7814\u7a76\u3001\u9009\u9898\u6d1e\u5bdf\u3001\u5bf9\u6807\u8d26\u53f7\u5206\u6790\u3001\u8bc4\u8bba\u533a\u89c2\u70b9\u5f52\u7eb3\u4e0e\u9700\u6c42\u6316\u6398\u3002\u8fd4\u56de\u63a5\u53e3\u5f53\u6b21\u5feb\u7167\uff0c\u65f6\u6548\u6027\u4ee5\u63a5\u53e3\u4e3a\u51c6\u3002\u4e0d\u91c7\u96c6\u79c1\u4fe1\u3001\u624b\u673a\u53f7\u3001\u5fae\u4fe1\u53f7\u7b49\u975e\u516c\u5f00\u8054\u7cfb\u65b9\u5f0f\u3002\u89e6\u53d1\uff1a\u6296\u97f3\u641c\u7d22\u3001\u641c\u7528\u6237\u3001\u627e\u8fbe\u4eba\u3001\u627e\u5bf9\u6807\u8d26\u53f7\u3001\u83b7\u5ba2\u3001\u7ebf\u7d22"
+    },
+    {
+      "id": "qianchuan-ai-agent-command-framework-main-skill.md",
+      "name": "agent-command-framework",
+      "repo": "qianchuan-ai/agent-command-framework",
+      "author": "qianchuan-ai",
+      "url": "https://github.com/qianchuan-ai/agent-command-framework",
+      "skill_md_url": "https://raw.githubusercontent.com/qianchuan-ai/agent-command-framework/main/SKILL.md",
+      "summary": "Agent Collaboration Loop \u2014 a skill for steering AI agents through multi-turn product development: lock what works, feed real evidence, verify the artifact.",
+      "category": "Other",
+      "tags": [
+        "agent-framework",
+        "agent-skills",
+        "ai-agent",
+        "claude-code"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:09:47Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: agent-command-framework\ndescription: |\n  Agent Collaboration Loop (ACL) \u2014 a method for steering any conversational AI agent through multi-round product development. Use when the user is iterating with an agent across rounds and hits one of these: the agent breaks what already worked (\"fixed A, broke B\"), resets parameters that were already tuned, reports \"done\" when the artifact says oth"
+    },
+    {
+      "id": "alexaaaocc-no-more-screen-recording-main-skill.md",
+      "name": "no-more-screen-recording",
+      "repo": "Alexaaaocc/no-more-screen-recording",
+      "author": "Alexaaaocc",
+      "url": "https://github.com/Alexaaaocc/no-more-screen-recording",
+      "skill_md_url": "https://raw.githubusercontent.com/Alexaaaocc/no-more-screen-recording/main/SKILL.md",
+      "summary": "\u518d\u4e5f\u4e0d\u7528\u5f55\u5c4f\u5566 \u2014 Share 1\u20133 screenshots or a rough recording to build crisp 1080p60 product demos in native macOS Swift or cross-platform Python.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "avfoundation",
+        "claude-code",
+        "codex"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:09:16Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: no-more-screen-recording\ndescription: >-\n  Create crisp 1080p60 product walkthrough videos by asking the user for 1\u20133\n  reference screenshots (or a rough recording) and reconstructing clean,\n  editable UI animations in native macOS Swift or repairing captures via\n  cross-platform Python. Never assumes browser, login, screenshot, or\n  screen-recording permissions. \u518d\u4e5f\u4e0d\u7528\u5f55\u5c4f\u5566\u3001\u4ea7\u54c1\u6f14\u793a\u89c6\u9891\u3001\u622a\u56fe\u8f6c\u6f14\u793a\u3001\u5f55\u5c4f\u4fee"
+    },
+    {
+      "id": "alexaaaocc-multilingual-vertical-video-main-skill.md",
+      "name": "multilingual-vertical-video",
+      "repo": "Alexaaaocc/multilingual-vertical-video",
+      "author": "Alexaaaocc",
+      "url": "https://github.com/Alexaaaocc/multilingual-vertical-video",
+      "skill_md_url": "https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/main/SKILL.md",
+      "summary": "9:16 (1080x1920 60fps) multilingual showcase video engine (EN/zh-TW/JA/KO), SRT safe-width/CPS linter & frame-accurate beat breakdown skill",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "i18n",
+        "localization",
+        "motion-design"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:09:28Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: multilingual-vertical-video\ndescription: Render 9:16 product videos and carousels on macOS with native Swift. Use for multilingual MP4 exports, changing products in an existing template, animating a custom layout in code, matching images to prompts or selections, and checking sidecar timing. Supports English, Traditional Chinese, Japanese and Korean. \u7ad6\u5c4f\u591a\u8bed\u79cd\u89c6\u9891\u3001\u7d20\u6750\u8f6e\u64ad\u3001\u4ee3\u7801\u6392\u7248\u3001\u4ea7\u54c1\u6f14\u793a\u3001\u672c\u5730\u5316\u6e32\u67d3\u3002\n---\n\n# "
+    },
+    {
+      "id": "gracestore-usa-5min-office-automation-main-skill.md",
+      "name": "5min-office-automation",
+      "repo": "gracestore-usa/5min-office-automation",
+      "author": "gracestore-usa",
+      "url": "https://github.com/gracestore-usa/5min-office-automation",
+      "skill_md_url": "https://raw.githubusercontent.com/gracestore-usa/5min-office-automation/main/SKILL.md",
+      "summary": "Free bilingual AI Agent Skill for Excel and Google Sheets: formulas, office workflows, and weekly quality reports. | \ud1f4\uadfc 5\ubd84 \uc5c5\ubb34\uc790\ub3d9\ud654",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "excel",
+        "excel-formulas"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:05:45Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: office-automation\ndescription: Automate Excel and Google Sheets tasks including status counts, conditional totals and filters, distinct lists, code lookups, duplicate highlighting, and weekly quality reports with photos. Preserve source data and verify spreadsheet results.\n---\n\n# Five-Minute Office Automation\n\nRespond in the user's language. Confirm the actual spreadsheet app, version, h"
+    },
+    {
+      "id": "jjjardev-jjjardev-stack-main-skill.md",
+      "name": "jjjardev-stack",
+      "repo": "jjjardev/jjjardev-stack",
+      "author": "jjjardev",
+      "url": "https://github.com/jjjardev/jjjardev-stack",
+      "skill_md_url": "https://raw.githubusercontent.com/jjjardev/jjjardev-stack/main/SKILL.md",
+      "summary": "Local-first verified memory, research, handoff, and artifact studio for AI harnesses \u2014 jds CLI + Agent Skill.",
+      "category": "Other",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "artifacts",
+        "cli"
+      ],
+      "requirements": [
+        "None"
+      ],
+      "stars": 0,
+      "first_seen": "2027-01-01T06:08:50Z",
+      "last_updated": "2027-01-01T06:05:13Z",
+      "status": "active",
+      "failed_checks": 0,
+      "preview_snippet": "---\nname: jjjardev-stack\ndescription: Local-first verified memory, research capture, pointer-only handoff, and artifact system for AI harnesses, operated through the jds CLI. Use when a task needs durable memory across sessions, claim-level verification with verbatim quotes against stored raw snapshots, dense memory cards with a validated HANDOFF.json resume pack, reproducible artifacts and experi"
     }
   ]
 }
